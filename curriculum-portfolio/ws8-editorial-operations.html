@@ -20,10 +20,10 @@
 </head>
 <body class="cp">
   <a class="skip-link" href="#main">Skip to main content</a>
-  <div class="c-crumb"><div class="container">
+  <nav class="c-crumb" aria-label="Portfolio shortcuts"><div class="container">
     <a href="../index.html">← Main portfolio: bzafranks.github.io</a>
     <a href="downloads.html">Download PDFs</a>
-  </div></div>
+  </div></nav>
   <header class="site-header">
     <nav class="nav" aria-label="Curriculum portfolio">
       <a class="brand" href="index.html">
@@ -55,7 +55,7 @@
   <div class="c-look"><strong>Look at this first:</strong> the <a href="#calibration">reviewer calibration guide</a>. Inconsistent severity ratings across contractors are the most common reason QA data cannot be trusted, and this is how I would prevent it.</div>
 
   <h2>1. Editorial brief</h2>
-  <div class="table-scroll"><table class="c-table"><tbody>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="1. Editorial brief (table)"><table class="c-table"><tbody>
     <tr><th scope="row">Deliverable</th><td>Grade 4 Unit 3, "Nature's Engineers": teacher guide (10 lessons), 24 student book pages, end-of-unit assessment, 10 slide decks</td></tr>
     <tr><th scope="row">Quality bar</th><td>Zero critical and zero major issues at print release; minor issues under 1 per page; all standards quoted verbatim; all facts sourced</td></tr>
     <tr><th scope="row">Style</th><td>House style guide v4 plus the unit glossary; Chicago for anything the guide does not cover</td></tr>
@@ -65,7 +65,7 @@
   </tbody></table></div>
 
   <h2>2. QA workflow and checkpoints</h2>
-  <div class="table-scroll"><table class="c-table">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="2. QA workflow and checkpoints (table)"><table class="c-table">
     <thead><tr><th scope="col">Stage</th><th scope="col">Owner</th><th scope="col">Entry criteria</th><th scope="col">Checks</th><th scope="col">Exit criteria</th></tr></thead>
     <tbody>
       <tr><td>0. Kickoff and calibration</td><td>QA lead</td><td>Brief signed off</td><td>Calibration exercise; agreement on severity</td><td>Reviewers within one severity level on 9 of 10 samples</td></tr>
@@ -80,7 +80,7 @@
 
   <h2>3. Tracker</h2>
   <p class="prose">A snapshot at the end of week 2, day 3. In practice this lives in a shared sheet or a project tool; the columns are what matter.</p>
-  <div class="table-scroll"><table class="c-table">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="3. Tracker (table)"><table class="c-table">
     <thead><tr><th scope="col">Component</th><th scope="col">Editor</th><th scope="col">Stage</th><th scope="col">Open crit/maj/min</th><th scope="col">Due</th><th scope="col">Status</th></tr></thead>
     <tbody>
       <tr><td>Lessons 1–3</td><td>Editor A</td><td>4. First proofs</td><td>0 / 0 / 3</td><td>Wk 2 Thu</td><td>On track</td></tr>
@@ -94,7 +94,7 @@
 
   <h2 id="calibration">4. Reviewer calibration guide</h2>
   <p class="prose">Before reviewing, every editor rates the same ten sample issues alone, then we compare. Where ratings differ by more than one level, we discuss until we agree on the rule, and the rule goes into this guide.</p>
-  <div class="table-scroll"><table class="c-table">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="4. Reviewer calibration guide (table)"><table class="c-table">
     <thead><tr><th scope="col">Severity</th><th scope="col">Rule</th><th scope="col">Example</th></tr></thead>
     <tbody>
       <tr><td><span class="c-sev critical">Critical</span></td><td>A student or teacher would learn something false, an assessment would score wrongly, or content could cause harm or legal exposure.</td><td>Wrong answer key; a factual error in a passage; an image used without permission.</td></tr>
@@ -103,7 +103,7 @@
     </tbody>
   </table></div>
   <h3>Calibration exercise results (simulated)</h3>
-  <div class="table-scroll"><table class="c-table">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Calibration exercise results (simulated) (table)"><table class="c-table">
     <thead><tr><th scope="col">Sample issue</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th><th scope="col">Agreed</th><th scope="col">Rule added</th></tr></thead>
     <tbody>
       <tr><td>Passage says hail falls "when the air is very cold"</td><td>Maj</td><td>Crit</td><td>Crit</td><td>Min</td><td>Critical</td><td>Any fact students would learn wrongly is critical, even if it is one clause.</td></tr>
@@ -123,7 +123,7 @@
   </div>
 
   <h2>6. Change request</h2>
-  <div class="table-scroll"><table class="c-table"><tbody>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="6. Change request (table)"><table class="c-table"><tbody>
     <tr><th scope="row">Request</th><td>CR-03: Replace Text 5 ("When Engineers Cause Trouble") with a shorter text for Grade 4.</td></tr>
     <tr><th scope="row">Requested by</th><td>Pilot teacher feedback via product team</td></tr>
     <tr><th scope="row">Impact</th><td>Affects Lesson 6, assessment items 17 and 18, the synthesis chart in Lesson 7. New text needs fact check and rights clearance. Estimated 3 editor days; pushes print release by 4 days.</td></tr>
@@ -133,7 +133,7 @@
   </tbody></table></div>
 
   <h2>7. Decision log</h2>
-  <div class="table-scroll"><table class="c-table">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="7. Decision log (table)"><table class="c-table">
     <thead><tr><th scope="col">ID</th><th scope="col">Date</th><th scope="col">Decision</th><th scope="col">Why</th><th scope="col">Owner</th></tr></thead>
     <tbody>
       <tr><td>D-01</td><td>Wk 1 Mon</td><td>Severity rules adopted from calibration</td><td>Ratings varied by two levels on 3 of 10 samples</td><td>QA lead</td></tr>
@@ -159,7 +159,7 @@
   </div>
 
   <h2>9. Quality scorecard (simulated data)</h2>
-  <div class="table-scroll"><table class="c-table">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="9. Quality scorecard (simulated data) (table)"><table class="c-table">
     <thead><tr><th scope="col">Measure</th><th scope="col">Definition</th><th scope="col">Target</th><th scope="col">Result</th></tr></thead>
     <tbody>
       <tr><td>Issues found before proofs</td><td>Share of all issues caught at Stages 1–3</td><td>85% or more</td><td>88% (142 of 161)</td></tr>
@@ -195,11 +195,11 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>Dr. Barbara Zá Franks, EdD</h4>
+          <h2 class="footer-h">Dr. Barbara Zá Franks, EdD</h2>
           <p style="color:#c9d6e6;">Curriculum development, instructional design and editorial quality assurance.</p>
         </div>
         <div>
-          <h4>This section</h4>
+          <h2 class="footer-h">This section</h2>
           <ul>
             <li><a href="index.html">Overview</a></li>
             <li><a href="work-samples.html">All work samples</a></li>
@@ -209,7 +209,7 @@
           </ul>
         </div>
         <div>
-          <h4>Connect</h4>
+          <h2 class="footer-h">Connect</h2>
           <ul>
             <li><a href="mailto:barbara.franks@mydreamedu.org">barbara.franks@mydreamedu.org</a></li>
             <li><a href="https://www.linkedin.com/in/barbara-franks/" target="_blank" rel="noopener">LinkedIn</a></li>
