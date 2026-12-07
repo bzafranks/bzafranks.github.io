@@ -33,7 +33,7 @@ const PAGES = join(HERE, "pages");
 const PARTIALS = join(HERE, "partials");
 const args = new Set(process.argv.slice(2));
 const BASE = "https://bzafranks.github.io/curriculum-portfolio/";
-const NAME = "Dr. Barbara Zá Franks, EdD";
+const NAME = "Dr. Barbara Z. Franks, EdD";
 const EMAIL = "barbara.franks@mydreamedu.org";
 const VERSION = "Version 1.0 · November 2026";
 
@@ -94,7 +94,6 @@ function layout(file, meta, body) {
 <body class="cp">
   <a class="skip-link" href="#main">Skip to main content</a>
   <div class="c-crumb"><div class="container">
-    <a href="../index.html">← Main portfolio: bzafranks.github.io</a>
     <a href="downloads.html">Download PDFs</a>
   </div></div>
   <header class="site-header">
@@ -132,8 +131,6 @@ ${expand(body)}
           <ul>
             <li><a href="mailto:${EMAIL}">${EMAIL}</a></li>
             <li><a href="https://www.linkedin.com/in/barbara-franks/" target="_blank" rel="noopener">LinkedIn</a></li>
-            <li><a href="../resume.html">Résumé</a></li>
-            <li><a href="../index.html">Main portfolio</a></li>
           </ul>
         </div>
       </div>

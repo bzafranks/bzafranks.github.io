@@ -112,7 +112,7 @@
     k2: "A timed observation is evidence. \"Slow\" and \"bored\" are judgments.",
     k3: "One focus per conversation. Five items become a list nobody acts on.",
     k4: "Silence is thinking time. Answering your own question takes the thinking away.",
-    k5: "Specific action, a time, and a way to check it."
+    k5: "The teacher's own idea, one specific action, and a date to check it."
   };
   var kc = document.getElementById("kc");
   if (kc) kc.addEventListener("submit", function (e) {
