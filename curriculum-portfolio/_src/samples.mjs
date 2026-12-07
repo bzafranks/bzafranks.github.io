@@ -4,7 +4,7 @@ export const SAMPLES = {
   ws1: {
     n: "WS1", file: "ws1-unit.html", label: "rep",
     title: "Nature's Engineers: A Grade 4 Knowledge-Building Unit",
-    hook: "How do beavers, termites and coral change the places they live?",
+    hook: "How do beavers, gopher tortoises and parrotfish change the places they live?",
     card: "A Grade 4 unit built on a sequenced text set about animals that reshape their environments. Students build knowledge text by text, read closely, discuss, and write an explanatory piece that cites evidence. Includes the unit plan, knowledge progression, five fully written lessons, a culminating task with rubric, and a rights log for every text. All texts are original.",
     tags: ["Knowledge-building units", "Text sets", "Comprehension", "Permissions"],
   },
