@@ -48,6 +48,20 @@ const card = (id) => {
 };
 const pathways = () => `<nav class="c-path" aria-label="Pathways by role">${PATHWAYS.map((p) => `<a href="${p.file}"><strong>${esc(p.name)}</strong><span>${esc(p.for)}</span></a>`).join("")}</nav>`;
 
+// Wide tables scroll sideways on phones: make each scroller a labelled,
+// keyboard-focusable region so it can be scrolled without a mouse.
+function scrollRegions(html) {
+  const seen = {};
+  return html.replace(/<div class="table-scroll">/g, (m, at) => {
+    const before = html.slice(0, at);
+    const hs = [...before.matchAll(/<h[2-5][^>]*>([\s\S]*?)<\/h[2-5]>/g)];
+    const label = hs.length ? hs[hs.length - 1][1].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim() : "Table";
+    seen[label] = (seen[label] || 0) + 1;
+    const name = seen[label] > 1 ? `${label} (table ${seen[label]})` : `${label} (table)`;
+    return `<div class="table-scroll" tabindex="0" role="region" aria-label="${esc(name)}">`;
+  });
+}
+
 function expand(html) {
   return html
     .replace(/\{\{INCLUDE:([\w-]+)\}\}/g, (_, n) => readFileSync(join(PARTIALS, n + ".html"), "utf8"))
@@ -93,9 +107,9 @@ function layout(file, meta, body) {
 </head>
 <body class="cp">
   <a class="skip-link" href="#main">Skip to main content</a>
-  <div class="c-crumb"><div class="container">
+  <nav class="c-crumb" aria-label="Portfolio shortcuts"><div class="container">
     <a href="downloads.html">Download PDFs</a>
-  </div></div>
+  </div></nav>
   <header class="site-header">
     <nav class="nav" aria-label="Curriculum portfolio">
       <a class="brand" href="index.html">
@@ -107,17 +121,17 @@ function layout(file, meta, body) {
     </nav>
   </header>
   <main id="main">
-${expand(body)}
+${scrollRegions(expand(body))}
   </main>
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>${esc(NAME)}</h4>
+          <h2 class="footer-h">${esc(NAME)}</h2>
           <p style="color:#c9d6e6;">Curriculum development, instructional design and editorial quality assurance.</p>
         </div>
         <div>
-          <h4>This section</h4>
+          <h2 class="footer-h">This section</h2>
           <ul>
             <li><a href="index.html">Overview</a></li>
             <li><a href="work-samples.html">All work samples</a></li>
@@ -127,7 +141,7 @@ ${expand(body)}
           </ul>
         </div>
         <div>
-          <h4>Connect</h4>
+          <h2 class="footer-h">Connect</h2>
           <ul>
             <li><a href="mailto:${EMAIL}">${EMAIL}</a></li>
             <li><a href="https://www.linkedin.com/in/barbara-franks/" target="_blank" rel="noopener">LinkedIn</a></li>

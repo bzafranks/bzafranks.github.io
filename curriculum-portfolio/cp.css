@@ -114,7 +114,7 @@ body.cp {
 
 /* Passages and student-facing text */
 .cp .c-passage { font-family: var(--font-head); font-size: 1.06rem; line-height: 1.75; background: #fffdf8; border: 1px solid var(--c-line); border-radius: 8px; padding: 1.4rem 1.6rem; margin: 1rem 0 1.4rem; max-width: 760px; }
-.cp .c-passage h4 { margin-top: 0; font-size: 1.25rem; }
+.cp .c-passage h3, .cp .c-passage h4 { margin-top: 0; font-size: 1.25rem; }
 .cp .c-passage .byline { font-family: "Segoe UI", system-ui, sans-serif; font-size: 0.8rem; color: var(--c-ink-soft); margin-top: -0.4rem; }
 .cp .c-passage p { margin: 0 0 0.9rem; }
 .cp .c-passage .pn { font-family: "Segoe UI", system-ui, sans-serif; font-size: 0.8rem; font-weight: 700; color: #4a5563; margin-right: 0.4rem; }
@@ -237,3 +237,6 @@ body.cp {
 .cp .l-flow li.end { border-left-color: var(--c-teal); }
 .cp .l-flow strong { color: var(--c-navy); }
 @media (max-width: 600px) { .cp .l-body { padding: 1rem; } .cp .l-flow li.branch { margin-left: 0.6rem; } }
+/* Footer column titles are h2 for heading order; keep the old small size. */
+.cp .site-footer .footer-h { font-size: 1.1rem; color: #fff; }
+.cp .table-scroll:focus-visible { outline: 3px solid var(--c-accent, #1f3a5f); outline-offset: 2px; }

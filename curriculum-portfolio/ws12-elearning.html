@@ -20,9 +20,9 @@
 </head>
 <body class="cp">
   <a class="skip-link" href="#main">Skip to main content</a>
-  <div class="c-crumb"><div class="container">
+  <nav class="c-crumb" aria-label="Portfolio shortcuts"><div class="container">
     <a href="downloads.html">Download PDFs</a>
-  </div></div>
+  </div></nav>
   <header class="site-header">
     <nav class="nav" aria-label="Curriculum portfolio">
       <a class="brand" href="index.html">
@@ -67,7 +67,7 @@
 
   <h2>3. Objective and mastery rule</h2>
   <p class="prose"><strong>Student-facing goal:</strong> I can explain how one change leads to another in a science text, and tell who it helps.</p>
-  <div class="table-scroll"><table class="c-table">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="3. Objective and mastery rule (table)"><table class="c-table">
     <thead><tr><th scope="col">Rule</th><th scope="col">Setting</th><th scope="col">Why</th></tr></thead>
     <tbody>
       <tr><th scope="row">Mastery</th><td>3 of 4 correct on the mastery check <strong>and</strong> the chain-ordering item correct</td><td>The chain item is the skill itself. A student who gets the three single-step items right but cannot order a chain has not mastered it.</td></tr>
@@ -91,7 +91,7 @@
   </ol>
 
   <h2 id="storyboard">5. Storyboard</h2>
-  <div class="table-scroll"><table class="c-table">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="5. Storyboard (table)"><table class="c-table">
     <thead><tr><th scope="col">Screen</th><th scope="col">On screen</th><th scope="col">Interaction</th><th scope="col">Feedback</th><th scope="col">Recorded</th></tr></thead>
     <tbody>
       <tr><th scope="row">1 Start</th><td>Goal in student words; 20 minutes; no timer; Listen; hints promised</td><td>Start button</td><td>None</td><td>launched</td></tr>
@@ -107,7 +107,7 @@
 
   <h2 id="feedback">6. Feedback design</h2>
   <p class="prose">Every wrong option was written to represent one of four predictable errors, so the feedback can name what went wrong instead of saying "try again," and the lesson can choose a reteach that fits.</p>
-  <div class="table-scroll"><table class="c-table">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="6. Feedback design (table)"><table class="c-table">
     <thead><tr><th scope="col">Error tag</th><th scope="col">What the student did</th><th scope="col">Example wrong option</th><th scope="col">Reteach if it is the top error</th></tr></thead>
     <tbody>
       <tr><th scope="row">Effect before cause</th><td>Ran the chain backwards</td><td>"The tortoise digs a burrow because the gopher frog depends on it."</td><td>"Which came first?" A cause always happens before its effect.</td></tr>
@@ -137,7 +137,7 @@
 
   <h2 id="data">7. Data specification</h2>
   <p class="prose">The lesson writes one event per interaction in an xAPI-style shape: actor, verb, object and an optional result. A platform's learning record store would receive these; in the portfolio they stay in the browser and show in the Designer view under the lesson. The written response is never sent, only its length and the checklist count, because a fourth grader's writing does not need to leave the classroom to be useful.</p>
-  <div class="table-scroll"><table class="c-table">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="7. Data specification (table)"><table class="c-table">
     <thead><tr><th scope="col">Verb</th><th scope="col">When</th><th scope="col">Result fields</th><th scope="col">Who uses it</th></tr></thead>
     <tbody>
       <tr><th scope="row">launched / experienced</th><td>Start, and each screen shown</td><td>None</td><td>Designers: where students stop</td></tr>
@@ -165,7 +165,7 @@
 
   <h2 id="qa">9. QA test paths</h2>
   <p class="prose">Each path below was run in an automated browser test against the working lesson before publishing, at desktop and phone widths, and the recorded events were checked against the data specification.</p>
-  <div class="table-scroll"><table class="c-table">
+  <div class="table-scroll" tabindex="0" role="region" aria-label="9. QA test paths (table)"><table class="c-table">
     <thead><tr><th scope="col">Path</th><th scope="col">Steps</th><th scope="col">Expected</th></tr></thead>
     <tbody>
       <tr><th scope="row">Straight through</th><td>Correct answers everywhere</td><td>Mastered on form A; no reteach; <code>passed</code> with score 4</td></tr>
@@ -196,11 +196,11 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>Dr. Barbara Z. Franks, EdD</h4>
+          <h2 class="footer-h">Dr. Barbara Z. Franks, EdD</h2>
           <p style="color:#c9d6e6;">Curriculum development, instructional design and editorial quality assurance.</p>
         </div>
         <div>
-          <h4>This section</h4>
+          <h2 class="footer-h">This section</h2>
           <ul>
             <li><a href="index.html">Overview</a></li>
             <li><a href="work-samples.html">All work samples</a></li>
@@ -210,7 +210,7 @@
           </ul>
         </div>
         <div>
-          <h4>Connect</h4>
+          <h2 class="footer-h">Connect</h2>
           <ul>
             <li><a href="mailto:barbara.franks@mydreamedu.org">barbara.franks@mydreamedu.org</a></li>
             <li><a href="https://www.linkedin.com/in/barbara-franks/" target="_blank" rel="noopener">LinkedIn</a></li>
