@@ -39,6 +39,8 @@ const VERSION = "Version 1.1 · December 2026 editorial revision";
 
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+const FOOTER_NOTE = "These materials have been independently developed for professional portfolio purposes and are not affiliated with, endorsed by or commissioned by any previous or prospective employer. Instructional materials are original demonstration resources, except where AI-generated content is explicitly identified and retained as evaluation evidence. No proprietary curriculum, confidential employer information or identifiable student data are included.";
+
 export const DISCLOSURE = "These materials are independently developed curriculum demonstration samples created for professional portfolio purposes. They are not affiliated with, endorsed by, or commissioned by any previous or prospective employer.";
 
 const label = (k) => `<span class="c-label ${k}">${esc(LABELS[k])}</span>`;
@@ -144,7 +146,7 @@ ${NAV.map(([h, t]) => `            <li><a href="${h}">${t}</a></li>`).join("\n")
           </ul>
         </div>
       </div>
-      <p class="c-foot-note">${esc(DISCLOSURE)} All texts, items and characters are original. No proprietary curriculum, internal assessment items, confidential employer information or student data appear in this section.</p>
+      <p class="c-foot-note">${esc(FOOTER_NOTE)}</p>
       <div class="footer-bottom">${VERSION} · © 2026 ${esc(NAME)} All rights reserved.</div>
     </div>
   </footer>
