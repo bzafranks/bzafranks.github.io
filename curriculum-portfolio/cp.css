@@ -90,7 +90,7 @@ body.cp {
 .cp .c-disclosure { font-size: 0.9rem; color: var(--c-ink-soft); border-top: 1px solid var(--c-line); padding-top: 1rem; margin-top: 2.4rem; }
 
 /* Cards and grids */
-.cp .c-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.1rem; }
+.cp .c-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 1.1rem; }
 .cp .c-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--c-line); border-top: 3px solid var(--c-navy); border-radius: 6px; padding: 1.2rem 1.25rem; color: var(--c-ink); text-decoration: none; }
 .cp a.c-card:hover { border-color: var(--c-navy); }
 .cp .c-card .n { font-family: var(--font-head); color: var(--c-gold-text); font-size: .92rem; }
@@ -146,7 +146,7 @@ body.cp {
 .cp .c-bar .fill { background: var(--c-navy); height: 14px; border-radius: 3px; }
 
 /* Slides */
-.cp .c-slides { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+.cp .c-slides { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 1rem; }
 .cp .c-slides figure { margin: 0; border: 1px solid var(--c-line); border-radius: 6px; overflow: hidden; background: #fff; }
 .cp .c-slides img { display: block; width: 100%; height: auto; }
 .cp .c-slides figcaption { font-size: 0.85rem; padding: 0.6rem 0.75rem; }
@@ -279,3 +279,4 @@ body.cp {
 .cp .l-video-tx { margin-top: 0.7rem; }
 .cp .l-video-tx summary { cursor: pointer; font-weight: 700; color: var(--c-navy); }
 @media (max-width: 600px) { .cp .l-video-frame { min-height: 17rem; } .cp .l-video-onscreen { font-size: 1.3em; } }
+.cp .grid-2 { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }

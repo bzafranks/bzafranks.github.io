@@ -41,7 +41,7 @@ const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").
 
 const FOOTER_NOTE = "These materials have been independently developed for professional portfolio purposes and are not affiliated with, endorsed by or commissioned by any previous or prospective employer. Instructional materials are original demonstration resources, except where AI-generated content is explicitly identified and retained as evaluation evidence. No proprietary curriculum, confidential employer information or identifiable student data are included.";
 
-export const DISCLOSURE = "These materials are independently developed curriculum demonstration samples created for professional portfolio purposes. They are not affiliated with, endorsed by, or commissioned by any previous or prospective employer.";
+export const DISCLOSURE = "These materials are independently developed curriculum demonstration samples created for professional portfolio purposes. They are not affiliated with, endorsed by, or commissioned by any previous or prospective employer. AI-generated content appears only in WS7 and WS10, where it is identified and retained unedited as evaluation evidence.";
 
 const label = (k) => `<span class="c-label ${k}">${esc(LABELS[k])}</span>`;
 const card = (id) => {
