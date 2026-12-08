@@ -1,0 +1,157 @@
+<!--meta {"title": "WS12 · Cause and Effect, One Link at a Time: Self-Paced Digital Lesson", "desc": "A self-paced Grade 4 eLearning lesson designed and built end to end: mastery rules, branching, item-level feedback, a targeted reteach, a storyboard, a data specification and QA test paths.", "nav": "work-samples.html", "pdf": "Franks-WS12-Self-Paced-eLearning-Lesson.pdf"} -->
+<section class="c-hero">
+  <div class="container">
+    <p class="eyebrow">WS12 · Self-paced student eLearning · Grade 4 ELA</p>
+    <h1>Cause and Effect, One Link at a Time</h1>
+    <p>A digital lesson a fourth grader completes alone on a device, with no teacher at their elbow. It teaches one reading skill, checks mastery on a text the student has never read, reteaches the specific error the student made, and records every step for the teacher and the platform.</p>
+    <div class="btn-row"><a class="btn gold" href="ws12-lesson.html">Open the working lesson</a><a class="btn ghost" href="#storyboard">Storyboard</a></div>
+  </div>
+</section>
+<section class="section">
+<div class="container prose-wide">
+  <dl class="c-glance">
+    <div><dt>Role</dt><dd>Instructional designer, writer and developer, all parts</dd></div>
+    <div><dt>Learner</dt><dd>Grade 4, working independently on a laptop or tablet</dd></div>
+    <div><dt>Length</dt><dd>About 20 minutes, 7 screens, no timer</dd></div>
+    <div><dt>Standards</dt><dd>RI.4.3 (explain what happened and why), RI.4.1 (refer to details)</dd></div>
+    <div><dt>Built</dt><dd>Working HTML and JavaScript; the storyboard is tool-neutral</dd></div>
+    <div><dt>Label</dt><dd>{{LABEL:rep}}</dd></div>
+  </dl>
+  <div class="c-look"><strong>Look at this first:</strong> open the <a href="ws12-lesson.html">working lesson</a>, choose a wrong answer in the mastery check on purpose, and follow the reteach branch. Then open the Designer view under the lesson to see the events it recorded.</div>
+
+  <h2>1. Challenge</h2>
+  <p class="prose">Samples 1 to 6 are teacher-led: a teacher reads the room, notices confusion and adjusts. A self-paced lesson has none of that. Every explanation, hint and correction has to be written in advance, every wrong answer has to lead somewhere useful, and the lesson has to decide on its own whether the student is ready to move on. This sample shows how I design for that, using one skill from the <a href="ws1-unit.html">Nature's Engineers unit</a>: building a cause-and-effect chain from a science text.</p>
+
+  <h2>2. Learner and context</h2>
+  <ul class="prose">
+    <li><strong>Who:</strong> Grade 4 students reading on or near grade level. Students reading well below grade level use the Listen read-aloud for every passage, and the lesson tells them how on the first screen.</li>
+    <li><strong>When:</strong> assigned between Lesson 2 and Lesson 3 of the unit, during small-group rotation, so the teacher is busy with another group. It also serves students who missed Lesson 1.</li>
+    <li><strong>What they already know:</strong> they have read "One Dam, Many Neighbors" in class. They have <em>not</em> yet read "Builders Underground," which the mastery check uses, so the check measures transfer, not memory.</li>
+    <li><strong>Constraints:</strong> no adult available to answer questions; shared devices, so no reliance on saved logins; must work with a keyboard and a screen reader; no audio files to maintain, so read-aloud comes from the site's text-to-speech.</li>
+  </ul>
+
+  <h2>3. Objective and mastery rule</h2>
+  <p class="prose"><strong>Student-facing goal:</strong> I can explain how one change leads to another in a science text, and tell who it helps.</p>
+  <div class="table-scroll"><table class="c-table">
+    <thead><tr><th scope="col">Rule</th><th scope="col">Setting</th><th scope="col">Why</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Mastery</th><td>3 of 4 correct on the mastery check <strong>and</strong> the chain-ordering item correct</td><td>The chain item is the skill itself. A student who gets the three single-step items right but cannot order a chain has not mastered it.</td></tr>
+      <tr><th scope="row">Hints</th><td>During guided practice only: one hint after the first miss, the answer with a reason after the second</td><td>Practice is for learning, so the lesson never leaves a student stuck. The mastery check has no hints, so it measures what the student can do alone.</td></tr>
+      <tr><th scope="row">Not mastered on form A</th><td>A short reteach chosen by the student's most frequent error, then a parallel form B</td><td>Repeating the same items would test memory. Form B tests the same skill on the same text with new items.</td></tr>
+      <tr><th scope="row">Not mastered on form B</th><td>Stop, and flag the student for a teacher check-in</td><td>Two forms is the limit. A third pass through the same screens rarely helps a struggling reader; a person does.</td></tr>
+      <tr><th scope="row">Written response</th><td>Not machine-scored; self-checklist for the student, scored by the teacher</td><td>A short explanation is the best evidence of the skill, and a keyword match would score it badly.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="flow">4. Lesson flow</h2>
+  <ol class="l-flow">
+    <li><strong>1 · Start.</strong> Goal, time, how to use Listen, and a promise that hints will appear.</li>
+    <li><strong>2 · Learn.</strong> Worked example: the student reveals a three-link chain from paragraph 2 one link at a time, then reads the "because test" and the two traps.</li>
+    <li><strong>3 · Quick check.</strong> One item on the because test. Feedback for every choice; the student moves on only after the correct choice.</li>
+    <li><strong>4 · Build a chain.</strong> Guided practice on paragraph 4: three links, each chosen from three options. Hint after one miss, the answer and a reason after two.</li>
+    <li><strong>5 · Write it.</strong> Two or three sentences explaining who the dam helps, with a four-point self-checklist.</li>
+    <li><strong>6 · Mastery check, form A.</strong> New text, four items, no hints, results at the end.</li>
+    <li class="branch"><strong>If not mastered:</strong> a reteach chosen by the top error tag, with one practice item, then <strong>form B</strong>. If form B is not mastered, the student is flagged for a teacher check-in.</li>
+    <li class="end"><strong>7 · Finish.</strong> Mastered: an optional challenge comparing the two animals. Not mastered: a message that the teacher will meet with them.</li>
+  </ol>
+
+  <h2 id="storyboard">5. Storyboard</h2>
+  <div class="table-scroll"><table class="c-table">
+    <thead><tr><th scope="col">Screen</th><th scope="col">On screen</th><th scope="col">Interaction</th><th scope="col">Feedback</th><th scope="col">Recorded</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1 Start</th><td>Goal in student words; 20 minutes; no timer; Listen; hints promised</td><td>Start button</td><td>None</td><td>launched</td></tr>
+      <tr><th scope="row">2 Learn</th><td>Paragraph 2; empty chain; because-test box (hidden until the chain is complete)</td><td>"Show the next link" three times; Next unlocks at the end</td><td>The because test and the two traps appear once the chain is built</td><td>worked example completed</td></tr>
+      <tr><th scope="row">3 Quick check</th><td>One question, three sentences</td><td>Choose one; can change the choice</td><td>A specific message for each choice; Next unlocks on the correct one</td><td>answer, success, error tag</td></tr>
+      <tr><th scope="row">4 Build a chain</th><td>Paragraph 4; first link given; "What happens next?"</td><td>Choose the next link, three times; wrong choices are struck through and disabled</td><td>Miss 1: why it is wrong plus a hint. Miss 2: the answer with a reason. Correct: the link joins the chain</td><td>answer per attempt, hints, answers shown</td></tr>
+      <tr><th scope="row">5 Write it</th><td>Prompt with a sentence starter; text box; 4-item checklist</td><td>Type; tick the checklist</td><td>None from the computer; the teacher scores it</td><td>word count, checklist ticks (not the text)</td></tr>
+      <tr><th scope="row">6 Mastery check</th><td>"Builders Underground," 5 numbered paragraphs; 4 questions</td><td>Radio buttons; Submit unlocks when all 4 are answered</td><td>Score, each item marked correct or "not yet" with the error named, then the next step</td><td>each answer, score, pass or fail, top error</td></tr>
+      <tr><th scope="row">6a Reteach</th><td>One idea matched to the error, one practice item</td><td>Choose one; Next unlocks on the correct choice</td><td>Specific message</td><td>reteach shown, answer</td></tr>
+      <tr><th scope="row">7 Finish</th><td>Mastered or complete message; optional challenge</td><td>Start over</td><td>None</td><td>completed, mastered, attempts, hints, answers shown; flag if needed</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="feedback">6. Feedback design</h2>
+  <p class="prose">Every wrong option was written to represent one of four predictable errors, so the feedback can name what went wrong instead of saying "try again," and the lesson can choose a reteach that fits.</p>
+  <div class="table-scroll"><table class="c-table">
+    <thead><tr><th scope="col">Error tag</th><th scope="col">What the student did</th><th scope="col">Example wrong option</th><th scope="col">Reteach if it is the top error</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Effect before cause</th><td>Ran the chain backwards</td><td>"The tortoise digs a burrow because the gopher frog depends on it."</td><td>"Which came first?" A cause always happens before its effect.</td></tr>
+      <tr><th scope="row">True, but not caused</th><td>Chose a true detail that the link before it does not cause</td><td>"The burrow is about fifteen feet long because the tortoise is a reptile."</td><td>"True is not enough." Read it aloud with <em>because</em>.</td></tr>
+      <tr><th scope="row">Not what this text says</th><td>Carried an idea over from the beaver text, or invented one</td><td>"The sandy forest would turn into a wetland."</td><td>"Find it in this text." Locate the sentence before choosing.</td></tr>
+      <tr><th scope="row">Skips a link</th><td>Jumped to a later effect</td><td>"Ducks and herons arrive" right after the water warms</td><td>Practice only: hint points to the very next sentence</td></tr>
+    </tbody>
+  </table></div>
+
+  <details class="c-lesson" id="items"><summary>Item bank: both mastery-check forms with keys and error tags</summary><div>
+    <p class="prose">Text: "Builders Underground," <a href="ws1-unit.html#progression">Text 2 of the unit</a>, original. Correct answers are spread across positions (form A: 2, 1, 3, 2; form B: 2, 3, 2, 3).</p>
+    <h4>Form A</h4>
+    <ol>
+      <li><strong>A1 · RI.4.3 · chain item.</strong> Which chain is in the right order? Key: <em>digs a deep burrow → air at the bottom stays cool and mild → other animals hide there from heat, cold and fire.</em> Distractors: the same chain starting with the animals (effect before cause); legs → shy → animals hide (true, but not caused).</li>
+      <li><strong>A2 · RI.4.1.</strong> According to paragraph 3, why do many animals survive a forest fire? Key: <em>they crowd into a burrow until the danger passes.</em> Distractors: tortoises are slow and shy (true, but not caused); they swim to the bottom of a pond (not in this text).</li>
+      <li><strong>A3 · RI.4.3.</strong> Which sentence passes the because test? Key: <em>the gopher frog is hard to find away from burrows because it depends on them.</em> Distractors: burrow length because it is a reptile (true, but not caused); the tortoise digs because the frog depends on it (effect before cause).</li>
+      <li><strong>A4 · RI.4.3.</strong> What would happen if gopher tortoises disappeared? Key: <em>many animals that use their burrows would struggle to survive.</em> Distractors: the forest would become a wetland (not in this text); the burrows would get longer (true, but not caused).</li>
+    </ol>
+    <h4>Form B</h4>
+    <ol>
+      <li><strong>B1 · RI.4.3 · chain item.</strong> Key: <em>burrow slopes deep → bottom stays cool on hot days → frogs hide there during the day.</em> Distractors: pine forests → domed shell → frogs hide (true, but not caused); frogs hide → burrow slopes → stays cool (effect before cause).</li>
+      <li><strong>B2 · RI.4.1.</strong> According to paragraph 2, why does the tortoise use its burrow? Key: <em>to escape heat, cold and predators.</em> Distractors: to store branches for winter (not in this text); because it is a reptile (true, but not caused).</li>
+      <li><strong>B3 · RI.4.3.</strong> Which sentence passes the because test? Key: <em>many animals survive fires because they crowd into burrows.</em> Distractors: the tortoise digs because animals survive fires (effect before cause); shy because the burrow is long (true, but not caused).</li>
+      <li><strong>B4 · RI.4.3.</strong> Why is the gopher tortoise called a keystone species? Key: <em>so many other animals rely on its burrows, the way an arch relies on its keystone.</em> Distractors: its shell is shaped like an arch (true, but not caused); it builds dams (not in this text).</li>
+    </ol>
+  </div></details>
+
+  <h2 id="data">7. Data specification</h2>
+  <p class="prose">The lesson writes one event per interaction in an xAPI-style shape: actor, verb, object and an optional result. A platform's learning record store would receive these; in the portfolio they stay in the browser and show in the Designer view under the lesson. The written response is never sent, only its length and the checklist count, because a fourth grader's writing does not need to leave the classroom to be useful.</p>
+  <div class="table-scroll"><table class="c-table">
+    <thead><tr><th scope="col">Verb</th><th scope="col">When</th><th scope="col">Result fields</th><th scope="col">Who uses it</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">launched / experienced</th><td>Start, and each screen shown</td><td>None</td><td>Designers: where students stop</td></tr>
+      <tr><th scope="row">answered</th><td>Every choice in practice, reteach and mastery check</td><td>response, success, errorTag, attempt, standard, form</td><td>Designers: item analysis. Teachers: which error to address</td></tr>
+      <tr><th scope="row">hinted / shown-answer</th><td>Guided practice misses</td><td>None</td><td>Designers: which step needs a better explanation</td></tr>
+      <tr><th scope="row">responded</th><td>Leaving the writing screen</td><td>words, selfCheckTicks, scoredBy: teacher</td><td>Teachers: who wrote little and needs a look</td></tr>
+      <tr><th scope="row">passed / failed</th><td>Mastery check submitted</td><td>score, max, chainItemCorrect, attempt, topError</td><td>Platform: unlock the next lesson. Teachers: grouping</td></tr>
+      <tr><th scope="row">flagged</th><td>Form B not mastered</td><td>reason, topError</td><td>Teachers: the check-in list</td></tr>
+      <tr><th scope="row">completed</th><td>Finish screen</td><td>mastered, attempts, hintsUsed, answersShown</td><td>Platform and teacher dashboards</td></tr>
+    </tbody>
+  </table></div>
+  <pre class="l-log" tabindex="0" aria-label="Example event">{"actor":"learner-demo","verb":"failed","object":"ws12/mastery-check/form-A","timestamp":"+412s",
+ "result":{"score":2,"max":4,"chainItemCorrect":false,"attempt":1,"topError":"reversed"}}</pre>
+  <p class="prose muted">The event names follow the shape of the xAPI specification so they are easy to map, but this build does not claim conformance with any standard or platform.</p>
+
+  <h2>8. Accessibility and UDL</h2>
+  <ul class="prose">
+    <li><strong>No drag-and-drop.</strong> Ordering is done by choosing the next link, so it works with a keyboard, a switch or a screen reader.</li>
+    <li><strong>Focus and announcements.</strong> Each new screen moves focus to its heading; feedback is announced through a polite live region; the step tracker marks the current step with <code>aria-current</code>.</li>
+    <li><strong>Real form controls.</strong> Mastery items are radio groups inside fieldsets with legends, so each question is read with its choices.</li>
+    <li><strong>Read-aloud.</strong> Every passage and question can be heard with the Listen reader. No information is given only in color: wrong choices are also struck through and disabled, and results say "correct" or "not yet."</li>
+    <li><strong>No timer, no penalty for hints.</strong> Hints and shown answers are recorded so the teacher knows, but they do not lower the mastery score.</li>
+    <li>Checked against WCAG 2.2 AA as a reference (contrast, keyboard, focus visible, reflow at 320 px). This is a design check, not a certification.</li>
+  </ul>
+
+  <h2 id="qa">9. QA test paths</h2>
+  <p class="prose">Each path below was run in an automated browser test against the working lesson before publishing, at desktop and phone widths, and the recorded events were checked against the data specification.</p>
+  <div class="table-scroll"><table class="c-table">
+    <thead><tr><th scope="col">Path</th><th scope="col">Steps</th><th scope="col">Expected</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Straight through</th><td>Correct answers everywhere</td><td>Mastered on form A; no reteach; <code>passed</code> with score 4</td></tr>
+      <tr><th scope="row">Hints in practice</th><td>Two wrong choices on a guided step</td><td>Hint after miss 1, answer after miss 2; <code>hinted</code> and <code>shown-answer</code> recorded; lesson continues</td></tr>
+      <tr><th scope="row">3 of 4, chain wrong</th><td>Miss only the chain item on form A</td><td>Not mastered despite 3 of 4; reteach for the chain item's error; form B</td></tr>
+      <tr><th scope="row">Reteach, then pass</th><td>Fail form A with reversed chains; pass form B</td><td>"Which came first?" reteach; <code>passed</code> on form B, attempt 2</td></tr>
+      <tr><th scope="row">Two misses</th><td>Fail both forms</td><td>Stops after form B; <code>flagged</code> for teacher check-in; no third form</td></tr>
+      <tr><th scope="row">Keyboard only</th><td>Tab, Space and Enter through every screen</td><td>Every control reachable; focus visible; focus lands on each new heading</td></tr>
+      <tr><th scope="row">Phone width</th><td>390 px viewport</td><td>No horizontal scroll; chain and choices readable</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>10. What I would do next</h2>
+  <ul class="prose">
+    <li><strong>Pilot with five to eight students</strong> using think-aloud, watching for the screen where they slow down or guess.</li>
+    <li><strong>Item analysis after real use:</strong> any distractor almost no one chooses gets rewritten, and any item that most students who pass still miss gets reviewed for ambiguity.</li>
+    <li><strong>Teacher view:</strong> a one-screen summary per class listing who mastered, who was flagged and the most common error, built from the same events.</li>
+    <li><strong>A short sequence:</strong> the same pattern for comparing two engineers (Lesson 3) and explaining a process (Lesson 4), so the mastery data builds across the unit.</li>
+  </ul>
+  <p class="prose muted">Design sources: mastery learning (Bloom, 1968), worked examples (Sweller &amp; Cooper, 1985), feedback that names the task and the next step (Hattie &amp; Timperley, 2007; Shute, 2008). Full citations are on the <a href="references.html#ws12">references page</a>.</p>
+  {{NEXT:ws1}}
+  {{DISCLOSURE}}
+</div>
+</section>
