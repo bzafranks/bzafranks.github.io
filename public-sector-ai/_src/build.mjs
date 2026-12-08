@@ -744,7 +744,7 @@ function pagePrint() {
     <h3 class="pmt">Alignment with documented priorities</h3>
     <ul class="psrc">${C.sources.filter((s) => ["mind-pillars", "ai-literacy-bis", "m365", "future-skills", "ai-committee"].includes(s.id)).map((s) => `<li>${esc(s.finding)} <em>(${esc(s.statusLabel || C.statusLabels[s.status])}; <a href="${esc(s.url)}">${esc(s.source.split(":")[0])}</a>, ${esc(s.date)})</em></li>`).join("")}</ul>
     <div class="pcta">
-      <div><h3>Request a strategic consultation</h3><p><a href="${CONSULT}">${esc(P.email)}</a> · <a href="${P.linkedin}">LinkedIn</a> · <a href="${B}">Online portfolio</a> · <a href="${C.meta.siteUrl}assets/docs/Dr-Barbara-Z-Franks-CV.pdf">Full CV</a></p></div>
+      <div><h3>Request a strategic consultation</h3><p><a href="${CONSULT}">${esc(P.email)}</a> · <a href="${P.linkedin}">LinkedIn</a> · <a href="${B}">Online portfolio</a> · <a href="${C.meta.siteUrl}assets/docs/Barbara-Za-Franks-CV.pdf">Full CV</a></p></div>
     </div>
     <p class="pdisc"><strong>Labels:</strong> ${C.evidenceKey.map((k) => `${esc(EV[k.k])} = ${esc(k.h.toLowerCase())}`).join("; ")}. <strong>Independence:</strong> ${esc(C.disclaimer)} Full register: <a href="${B}sources.html">${B.replace("https://", "")}sources.html</a>.</p>
     ${foot(7)}

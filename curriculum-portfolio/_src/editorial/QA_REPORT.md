@@ -41,8 +41,8 @@ Framing and commentary now use complete sentences, precise terminology and measu
 
 1. The review proposed "more than 18 years"; the CV states 18 years, and the site uses "18 years".
 2. The review's proposed wording used British spelling; the curriculum portfolio uses American English because it is aligned to U.S. standards, as the review itself recommends for U.S.-focused work.
-3. The CV file name (`Dr-Barbara-Z-Franks-CV.pdf`) still contains "Dr." and "Z". Renaming it would change a public link and is left unchanged unless the author asks.
-4. The CV PDF itself still reads "Doctor of Education", which is the formal degree title; it is a source document and was not regenerated.
+3. Resolved: the CV is now `Barbara-Za-Franks-CV.pdf`; a copy remains at the old address so links already shared continue to work.
+4. Resolved: the CV PDF now reads "Doctorate of Education (EdD) in Leadership". Its running header still reads "Barbara Z. Franks, EdD"; changing it requires the source document.
 
 ## Second revision pass
 
