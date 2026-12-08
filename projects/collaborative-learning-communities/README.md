@@ -3,7 +3,7 @@
 **Educational Leadership & School Improvement Suite · Leadership Project #11 (L11)**
 A complete operating system for building thriving **Professional Learning Communities (PLCs)** — six PLC pillars, collaborative inquiry, lesson study, job-embedded professional learning, a shared knowledge library, a facilitator toolkit, and a community health dashboard.
 
-Part of the portfolio of **Dr. Barbara Zá Franks**, built on the shared portfolio design system.
+Part of the portfolio of **Barbara Zá Franks, EdD**, built on the shared portfolio design system.
 
 🔗 **Live:** https://bzafranks.github.io/projects/collaborative-learning-communities/
 
@@ -46,4 +46,4 @@ A through-line to Dr. Franks' doctoral research on *leadership behaviors* connec
 - **App shell:** sticky `.app-rail` left nav + `.app-main`; `.app-bar` with notification center, export, and dark-mode toggle; command palette (Ctrl/⌘+K).
 - **Persistence:** `localStorage` (`clc:` prefix — theme, assessment, idea wall).
 
-© Dr. Barbara Zá Franks · All data is illustrative sample data for demonstration.
+© Barbara Zá Franks, EdD · All data is illustrative sample data for demonstration.

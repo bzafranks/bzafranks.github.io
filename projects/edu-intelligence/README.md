@@ -1,8 +1,8 @@
 # Bahamas Educational Intelligence Platform
 ### A Data-Driven Instruction & School Improvement System
 
-Project #6 in the **Curriculum Innovation & Instructional Design Portfolio** of Dr. Barbara Z.
-Franks — and the first **Instructional Leadership** project. Built on the portfolio's shared
+Project #6 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, EdD
+ — and the first **Instructional Leadership** project. Built on the portfolio's shared
 design system; deployed at **https://bzafranks.github.io/projects/edu-intelligence/**.
 
 ## 📘 Project Overview
@@ -66,4 +66,4 @@ leadership, and advise ministries on educational data strategy — a flagship **
 Leadership** piece.
 
 ---
-*© Dr. Barbara Zá Franks. All data shown is illustrative and created for demonstration.*
+*© Barbara Zá Franks, EdD. All data shown is illustrative and created for demonstration.*

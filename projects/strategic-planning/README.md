@@ -1,7 +1,7 @@
 # Strategic Planning Blueprint
 ### A Comprehensive Framework for Designing, Executing & Monitoring High-Impact Educational Strategies
 
-A project in the **Educational Leadership & School Improvement Suite**, part of Dr. Barbara Zá Franks'
+A project in the **Educational Leadership & School Improvement Suite**, part of Barbara Zá Franks'
 portfolio. Built on the shared portfolio design system; deployed at
 **https://bzafranks.github.io/projects/strategic-planning/**.
 
@@ -64,5 +64,5 @@ accountability structures, and lead long-term organizational transformation — 
 boards, and universities.
 
 ---
-*© Dr. Barbara Zá Franks. A framework created for demonstration; research-informed, with illustrative
+*© Barbara Zá Franks, EdD. A framework created for demonstration; research-informed, with illustrative
 strategic plans & data.*

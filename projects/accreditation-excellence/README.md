@@ -1,7 +1,7 @@
 # Accreditation Excellence Framework
 ### A Comprehensive Quality-Assurance System for School Accreditation, Continuous Improvement & Institutional Excellence
 
-A project in the **Educational Leadership & School Improvement Suite**, part of Dr. Barbara Zá Franks'
+A project in the **Educational Leadership & School Improvement Suite**, part of Barbara Zá Franks'
 portfolio. Built on the shared portfolio design system; deployed at
 **https://bzafranks.github.io/projects/accreditation-excellence/**.
 
@@ -66,5 +66,5 @@ accreditation with strategic school improvement — for ministries, accreditatio
 universities, and international schools.
 
 ---
-*© Dr. Barbara Zá Franks. A framework created for demonstration; research-informed, with illustrative
+*© Barbara Zá Franks, EdD. A framework created for demonstration; research-informed, with illustrative
 standards & evidence.*

@@ -1,8 +1,8 @@
 # AI Individual Learning Plan Generator
 ### An AI-Powered Personalized Learning & Student-Success Planning Platform
 
-Project #13 in the **Curriculum Innovation & Instructional Design Portfolio** of Dr. Barbara Z.
-Franks, part of the **AI for Education Innovation Suite**. Built on the portfolio's shared design
+Project #13 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, EdD
+, part of the **AI for Education Innovation Suite**. Built on the portfolio's shared design
 system; deployed at **https://bzafranks.github.io/projects/ai-ilp-generator/**.
 
 ## 📘 Project Overview
@@ -69,5 +69,5 @@ Individual Learning Plan systems, integrate learning analytics into planning, su
 differentiation, and apply responsible AI that strengthens — rather than replaces — educator judgment.
 
 ---
-*© Dr. Barbara Zá Franks. A platform prototype for demonstration; all data is fictional and AI is
+*© Barbara Zá Franks, EdD. A platform prototype for demonstration; all data is fictional and AI is
 simulated. The AI is a planning assistant; educators review and approve all plans.*

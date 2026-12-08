@@ -2,8 +2,7 @@
 
 *Reimagining the Bahamas National Curriculum Through Mastery-Based Learning.*
 
-Project #4 in the **Curriculum Innovation & Instructional Design Portfolio** of Dr. Barbara Z.
-Franks. Built on the portfolio's shared design system; deployed at
+Project #4 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, EdD. Built on the portfolio's shared design system; deployed at
 **https://bzafranks.github.io/projects/grade4-cbe/**.
 
 ## 📘 Project Overview
@@ -73,4 +72,4 @@ schools and ministries.
 
 ---
 *Curriculum outcomes © Bahamas Ministry of Education (2022–2027), used for educational
-demonstration with fidelity. System design © Dr. Barbara Zá Franks.*
+demonstration with fidelity. System design © Barbara Zá Franks, EdD.*

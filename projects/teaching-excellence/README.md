@@ -1,8 +1,8 @@
 # Teaching Excellence & Instructional Leadership Framework
 ### An Evidence-Based System for Developing Exceptional Teaching Through Leadership, Coaching & Continuous Improvement
 
-The third project in the **Educational Leadership & School Improvement Suite**, part of Dr. Barbara Z.
-Franks' portfolio. Built on the shared portfolio design system; deployed at
+The third project in the **Educational Leadership & School Improvement Suite**, part of Barbara Zá Franks, EdD
+' portfolio. Built on the shared portfolio design system; deployed at
 **https://bzafranks.github.io/projects/teaching-excellence/**.
 
 ## 📘 Project Overview
@@ -69,5 +69,5 @@ curriculum and instructional improvement — for ministries, districts, universi
 organizations.
 
 ---
-*© Dr. Barbara Zá Franks. A framework created for demonstration; research-informed, with illustrative
+*© Barbara Zá Franks, EdD. A framework created for demonstration; research-informed, with illustrative
 classroom scenarios.*

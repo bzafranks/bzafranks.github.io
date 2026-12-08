@@ -1,7 +1,7 @@
 # School Improvement Operating System
 ### An Enterprise Framework for Building High-Performing Schools Through Continuous Improvement
 
-A project in the **Educational Leadership & School Improvement Suite**, part of Dr. Barbara Zá Franks'
+A project in the **Educational Leadership & School Improvement Suite**, part of Barbara Zá Franks'
 portfolio. Built on the shared portfolio design system; deployed at
 **https://bzafranks.github.io/projects/school-improvement/**.
 
@@ -68,5 +68,5 @@ into one operating system, and develop executive dashboards — for ministries, 
 agencies, and school networks.
 
 ---
-*© Dr. Barbara Zá Franks. An operating system created for demonstration; research-informed, with
+*© Barbara Zá Franks, EdD. An operating system created for demonstration; research-informed, with
 illustrative school scenarios.*

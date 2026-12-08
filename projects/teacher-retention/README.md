@@ -1,8 +1,8 @@
 # Teacher Retention & Workforce Excellence System
 ### An Evidence-Based Leadership System for Teacher Satisfaction, Commitment & Long-Term Retention
 
-The second project in the **Educational Leadership & School Improvement Suite**, part of Dr. Barbara Z.
-Franks' portfolio. Built on the shared portfolio design system; deployed at
+The second project in the **Educational Leadership & School Improvement Suite**, part of Barbara Zá Franks, EdD
+' portfolio. Built on the shared portfolio design system; deployed at
 **https://bzafranks.github.io/projects/teacher-retention/**.
 
 ## 📘 Project Overview
@@ -67,5 +67,5 @@ improve workforce stability through leadership, design people analytics and earl
 education, and lead large-scale school-improvement and workforce-transformation initiatives.
 
 ---
-*© Dr. Barbara Zá Franks. A system created for demonstration; research-informed, with illustrative
+*© Barbara Zá Franks, EdD. A system created for demonstration; research-informed, with illustrative
 school data and scenarios.*

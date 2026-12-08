@@ -1,8 +1,7 @@
 # Bahamas Career & Future Skills Academy
 ### A Digital Learning Ecosystem for Technical High School Diploma Pathways
 
-Project #7 in the **Curriculum Innovation & Instructional Design Portfolio** of Dr. Barbara Z.
-Franks. Built on the portfolio's shared design system; deployed at
+Project #7 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, EdD. Built on the portfolio's shared design system; deployed at
 **https://bzafranks.github.io/projects/career-skills/**.
 
 ## 📘 Project Overview
@@ -66,5 +65,5 @@ AI &amp; digital literacy into secondary education, build school–industry part
 system-level educational innovation supporting a national initiative.
 
 ---
-*© Dr. Barbara Zá Franks. A prototype vision; all data shown is illustrative and created for
+*© Barbara Zá Franks, EdD. A prototype vision; all data shown is illustrative and created for
 demonstration. Complements, and does not replace, the Bahamas Ministry of Education curriculum.*

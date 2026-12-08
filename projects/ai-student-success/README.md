@@ -1,8 +1,8 @@
 # AI Student Success Early Warning System
 ### An AI-Powered Predictive Analytics & Intervention Platform for K–12 Education
 
-Project #12 in the **Curriculum Innovation & Instructional Design Portfolio** of Dr. Barbara Z.
-Franks, part of the **AI for Education Innovation Suite**. Built on the portfolio's shared design
+Project #12 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, EdD
+, part of the **AI for Education Innovation Suite**. Built on the portfolio's shared design
 system; deployed at **https://bzafranks.github.io/projects/ai-student-success/**.
 
 ## 📘 Project Overview
@@ -70,5 +70,5 @@ analytics responsibly, build MTSS/intervention management systems, translate dat
 human-centered AI for schools, and support equity through early identification and coordinated support.
 
 ---
-*© Dr. Barbara Zá Franks. A platform prototype for demonstration; all data is fictional and AI is
+*© Barbara Zá Franks, EdD. A platform prototype for demonstration; all data is fictional and AI is
 simulated. Recommendations are decision-support and require educator review.*
