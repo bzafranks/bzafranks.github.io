@@ -3,7 +3,7 @@
 **Educational Leadership & School Improvement Suite · Leadership Project #10 (L10)**
 An executive decision-intelligence platform for educational leadership — measuring leadership effectiveness, organizational health, school performance, teacher retention, and strategic execution through executive dashboards, scorecards, and predictive insights.
 
-Part of the portfolio of **Dr. Barbara Z. Franks**, built on the shared portfolio design system.
+Part of the portfolio of **Dr. Barbara Zá Franks**, built on the shared portfolio design system.
 
 🔗 **Live:** https://bzafranks.github.io/leadership-intelligence/
 
@@ -43,4 +43,4 @@ A dedicated **Teacher Retention** module operationalizes Dr. Franks' doctoral re
 - **App shell:** sticky `.app-rail` left nav + `.app-main`; `.app-bar` with notification center, export, and dark-mode toggle; command palette (Ctrl/⌘+K).
 - **Persistence:** `localStorage` (`li:` prefix).
 
-© Dr. Barbara Z. Franks · All data is illustrative sample data for demonstration.
+© Dr. Barbara Zá Franks · All data is illustrative sample data for demonstration.

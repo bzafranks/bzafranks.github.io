@@ -72,5 +72,5 @@ software, lead AI innovation in teaching and learning, and create commercially v
 technology — the first product in an integrated **AI for Education Innovation Suite**.
 
 ---
-*© Dr. Barbara Z. Franks. A product prototype created for demonstration; all AI is simulated and all
+*© Dr. Barbara Zá Franks. A product prototype created for demonstration; all AI is simulated and all
 figures are illustrative.*

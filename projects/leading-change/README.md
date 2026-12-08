@@ -1,7 +1,7 @@
 # Leading Change
 ### A Comprehensive Framework for Leading Sustainable School Transformation
 
-A project in the **Educational Leadership & School Improvement Suite**, part of Dr. Barbara Z. Franks'
+A project in the **Educational Leadership & School Improvement Suite**, part of Dr. Barbara Zá Franks'
 portfolio. Built on the shared portfolio design system; deployed at
 **https://bzafranks.github.io/projects/leading-change/**.
 
@@ -64,5 +64,5 @@ transformation, build sustainable implementation strategies, align people/proces
 executive tools for monitoring change — for ministries, districts, universities, and school networks.
 
 ---
-*© Dr. Barbara Z. Franks. A framework created for demonstration; research-informed, with illustrative
+*© Dr. Barbara Zá Franks. A framework created for demonstration; research-informed, with illustrative
 transformation scenarios.*

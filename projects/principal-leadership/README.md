@@ -72,5 +72,5 @@ principal-development frameworks, translate research into practical implementati
 transformational school improvement — for ministries, districts, universities, and leadership academies.
 
 ---
-*© Dr. Barbara Z. Franks. A leadership framework created for demonstration; research-informed, with
+*© Dr. Barbara Zá Franks. A leadership framework created for demonstration; research-informed, with
 illustrative examples and scenarios.*

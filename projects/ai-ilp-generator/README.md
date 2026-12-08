@@ -69,5 +69,5 @@ Individual Learning Plan systems, integrate learning analytics into planning, su
 differentiation, and apply responsible AI that strengthens — rather than replaces — educator judgment.
 
 ---
-*© Dr. Barbara Z. Franks. A platform prototype for demonstration; all data is fictional and AI is
+*© Dr. Barbara Zá Franks. A platform prototype for demonstration; all data is fictional and AI is
 simulated. The AI is a planning assistant; educators review and approve all plans.*

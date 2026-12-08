@@ -1,7 +1,7 @@
 # Educational Leadership Academy
 ### A World-Class Professional Learning Ecosystem for Developing Transformational Educational Leaders
 
-A project in the **Educational Leadership & School Improvement Suite**, part of Dr. Barbara Z. Franks'
+A project in the **Educational Leadership & School Improvement Suite**, part of Dr. Barbara Zá Franks'
 portfolio. Built on the shared portfolio design system; deployed at
 **https://bzafranks.github.io/projects/leadership-academy/**.
 
@@ -67,5 +67,5 @@ competency-based certification systems, create scalable development pathways, in
 simulation-based practice, and lead leadership capacity-building at school, district, and national levels.
 
 ---
-*© Dr. Barbara Z. Franks. An academy created for demonstration; research-informed, with illustrative
+*© Dr. Barbara Zá Franks. An academy created for demonstration; research-informed, with illustrative
 courses and scenarios.*

@@ -67,5 +67,5 @@ improve workforce stability through leadership, design people analytics and earl
 education, and lead large-scale school-improvement and workforce-transformation initiatives.
 
 ---
-*© Dr. Barbara Z. Franks. A system created for demonstration; research-informed, with illustrative
+*© Dr. Barbara Zá Franks. A system created for demonstration; research-informed, with illustrative
 school data and scenarios.*
