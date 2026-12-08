@@ -135,7 +135,7 @@
   function say(t) { if (live) { live.textContent = ""; setTimeout(function () { live.textContent = t; }, 30); } }
   function passage(paras, label, start) {
     var box = el("div", "c-passage");
-    if (label) box.appendChild(el("h4", null, esc(label)));
+    if (label) box.appendChild(el("h3", null, esc(label)));
     paras.forEach(function (p, i) { box.appendChild(el("p", null, '<span class="pn">' + ((start || 1) + i) + "</span>" + esc(p))); });
     return box;
   }

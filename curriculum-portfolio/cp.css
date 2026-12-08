@@ -207,7 +207,7 @@ body.cp {
 .cp .l-steps li.done { background: var(--c-teal-soft); border-color: var(--c-teal); color: var(--c-ink); }
 .cp .l-steps li.now { background: var(--c-navy); border-color: var(--c-navy); color: #fff; font-weight: 700; }
 .cp .l-pct { margin: 0.5rem 0 0; font-size: 0.85rem; color: var(--c-ink-soft); }
-.cp .l-body { padding: 1.2rem 1.4rem 1.6rem; scroll-margin-top: 1rem; }
+.cp .l-body { padding: 1.2rem 1.4rem 1.6rem; scroll-margin-top: 5.5rem; }
 .cp .l-screen h2 { margin-top: 0.2rem; }
 .cp .l-screen h2:focus { outline: none; }
 .cp .l-goal { background: var(--c-warm); border-left: 4px solid var(--c-gold); padding: 0.7rem 1rem; border-radius: 6px; }
