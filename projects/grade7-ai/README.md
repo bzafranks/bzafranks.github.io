@@ -2,7 +2,7 @@
 
 *A Personalized Learning Ecosystem that Adapts to Every Learner.*
 
-Project #3 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, EdD. Built on the portfolio's shared design system and deployed within the monorepo at
+Project #3 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, Ed.D. Built on the portfolio's shared design system and deployed within the monorepo at
 **https://bzafranks.github.io/projects/grade7-ai/**.
 
 ## 📘 Project Overview
@@ -68,4 +68,4 @@ architect, or Chief Academic Officer.
 
 ---
 *Original content for demonstration. Standards reference the Common Core State Standards for
-Grade 7 ELA. © Barbara Zá Franks, EdD.*
+Grade 7 ELA. © Barbara Zá Franks, Ed.D.*

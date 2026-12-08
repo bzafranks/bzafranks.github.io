@@ -3,14 +3,14 @@
 > Portable rebuild/extend spec for the whole portfolio. Hand to any Claude/developer.
 
 ## 1. Summary
-The umbrella **monorepo + shared design system** for the portfolio of Barbara Zá Franks, EdD
+The umbrella **monorepo + shared design system** for the portfolio of Barbara Zá Franks, Ed.D.
 (D.R.E.A.M. Learning Solutions). Static site (HTML/CSS/JS, no deps, `localStorage`), hosted as a
 **GitHub user site** at the repo `bzafranks.github.io` → root domain `https://bzafranks.github.io/`.
 Every project shares ONE `design-system.css` + `portfolio.js`. Two pillars: **Instructional
 Design** (gold) and **Instructional Leadership** (teal).
 
 ## 2. Brand
-D.R.E.A.M. Learning Solutions · Barbara Zá Franks, EdD, President & CEO ·
+D.R.E.A.M. Learning Solutions · Barbara Zá Franks, Ed.D., President & CEO ·
 barbara.franks@mydreamedu.org · GitHub github.com/bzafranks. Subtitle: "Innovative Learning
 Solutions for Schools, Districts, Ministries of Education, and EdTech Organizations."
 

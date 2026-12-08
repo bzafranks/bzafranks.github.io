@@ -68,5 +68,5 @@ into one operating system, and develop executive dashboards — for ministries, 
 agencies, and school networks.
 
 ---
-*© Barbara Zá Franks, EdD. An operating system created for demonstration; research-informed, with
+*© Barbara Zá Franks, Ed.D. An operating system created for demonstration; research-informed, with
 illustrative school scenarios.*

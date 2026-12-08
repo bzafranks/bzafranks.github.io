@@ -12,21 +12,21 @@ export const SAMPLES = {
     n: "WS2", file: "ws2-texts.html", label: "rep",
     title: "Original Literary and Informational Texts: Development and Text Complexity Analysis for Grades 3–5",
     hook: "Original passages, each accompanied by a text complexity analysis.",
-    card: "Six original literary and informational texts for readers in Grades 3–5, several set in The Bahamas. Each comes with a qualitative analysis, a quantitative readability estimate, and reader-and-task notes explaining where it fits and why. It shows writing for young readers and the judgment behind placing a text in a grade band, without relying on a single score.",
+    card: "Six original literary and informational texts for readers in Grades 3–5, several set in The Bahamas. Each comes with a qualitative analysis, a quantitative readability estimate, and reader-and-task notes explaining where it fits and why. It demonstrates writing for young readers and the professional judgment involved in placing a text within a grade band without relying on a single score.",
     tags: ["Original texts", "Text complexity", "Literary and informational", "Culturally relevant"],
   },
   ws3: {
     n: "WS3", file: "ws3-vocabulary.html", label: "rep",
     title: "Words That Unlock Words: A Grade 4 Vocabulary and Morphology Instructional Module",
     hook: "Morphology instruction that enables students to determine the meaning of unfamiliar words independently.",
-    card: "A Grade 4 vocabulary module drawn from the unit texts: a word selection rationale, explicit routines for Tier 2 words, morphology lessons on high-utility prefixes, suffixes and roots, and practice with corrective feedback. It connects word knowledge to comprehension, the language strands of the Reading Rope, and shows how each word earned its place.",
+    card: "A Grade 4 vocabulary module drawn from the unit texts: a word selection rationale, explicit routines for Tier 2 words, morphology lessons on high-utility prefixes, suffixes and roots, and practice with corrective feedback. It connects word knowledge to comprehension and the language strands of the Reading Rope, and documents the rationale for each word selected.",
     tags: ["Vocabulary", "Morphology", "Structured literacy"],
   },
   ws4: {
     n: "WS4", file: "ws4-writing.html", label: "rep",
     title: "From Sentence to Essay: A Scaffolded Grade 5 Writing Instruction Sequence",
     hook: "Sentence-level instruction that builds toward an evidence-based opinion essay.",
-    card: "A Grade 5 sequence that moves students from sentence-level work to paragraphs to a short opinion essay, grounded in paired texts. Includes modeled writing, graphic organizers, sentence expansion and combining, annotation and cross-text tasks, and an analytic rubric with scored examples. Sentence-level techniques are described in my own words, not borrowed from any program.",
+    card: "A Grade 5 sequence that moves students from sentence-level work to paragraphs to a short opinion essay, grounded in paired texts. Includes modeled writing, graphic organizers, sentence expansion and combining, annotation and cross-text tasks, and an analytic rubric with scored examples. Sentence-level techniques are described in original terms and are not drawn from any commercial program.",
     tags: ["Writing instruction", "Sentence-level work", "Text-based writing", "Rubrics"],
   },
   ws5: {
@@ -47,21 +47,21 @@ export const SAMPLES = {
     n: "WS7", file: "ws7-editorial-qa.html", label: "ai",
     title: "Editorial Quality Assurance of AI-Generated Instructional Content: A Curriculum Review Case Study",
     hook: "An unedited AI draft, a complete issue log and the revised final version presented side by side.",
-    card: "An AI model was given a lesson brief, and its unedited draft was reviewed as a curriculum editor would: accuracy, alignment, accessibility, style consistency, bias and sources. The case study shows the redline, the issue log by category and severity, the revision cycle, the clean final and a print proofing pass. Every issue documented was present in the original draft.",
+    card: "An AI model was given a lesson brief, and its unedited draft was reviewed to professional curriculum editing standards for accuracy, alignment, accessibility, style consistency, bias and sources. The case study shows the redline, the issue log by category and severity, the revision cycle, the clean final and a print proofing pass. Every issue documented was present in the original draft.",
     tags: ["Editorial QA", "Copyediting", "Accessibility review", "Print proofing"],
   },
   ws8: {
     n: "WS8", file: "ws8-editorial-operations.html", label: "sim",
     title: "Curriculum Editorial Operations and Quality Assurance Management: A Simulated Release Cycle",
     hook: "A methodology for managing quality assurance across a team of contract editors.",
-    card: "A simulated curriculum release run end to end: an editorial brief, a QA workflow with checkpoints, a tracker, a reviewer calibration guide, vendor query templates, a change request, a decision log, status updates and a quality scorecard. Team members, timelines and data are simulated and labeled, so it shows method, not track record.",
+    card: "A simulated curriculum release run end to end: an editorial brief, a QA workflow with checkpoints, a tracker, a reviewer calibration guide, vendor query templates, a change request, a decision log, status updates and a quality scorecard. Team members, timelines and data are simulated and labeled; the sample demonstrates methodology rather than a record of performance.",
     tags: ["QA process design", "Contractor coordination", "Quality metrics"],
   },
   ws9: {
     n: "WS9", file: "ws9-adult-module.html", label: "rep",
     title: "Mentoring New Teachers Through Feedback Conversations: A Blended Professional Learning Program",
     hook: "An online and blended program for educators responsible for teacher induction, development and retention.",
-    card: "A short online course with a live session for school leaders and mentors who support teachers in their first three years. Learners study a worked feedback conversation, practice in a branching scenario, check their understanding and plan a real conversation. Includes the design document, LMS structure, storyboard, facilitator guide, usability plan and evaluation plan.",
+    card: "A short online course with a live session for school leaders and mentors who support teachers in their first three years. Learners study a worked feedback conversation, practice in a branching scenario, check their understanding and plan a real conversation. Includes the design document, LMS structure, storyboard, facilitator guide, usability test plan and evaluation plan.",
     tags: ["Adult learning", "ADDIE", "Scenario design", "LMS", "Evaluation"],
   },
   ws10: {
@@ -96,7 +96,7 @@ export const SAMPLES = {
     n: "WS14", file: "ws14-foundational.html", label: "rep",
     title: "The Magic of a Quiet Letter: A K–2 Structured Literacy Module on Foundational Phonics Skills",
     hook: "One phonics pattern introduced, taught explicitly and extended across three grades.",
-    card: "A structured literacy sample: a Kindergarten bridge lesson, five scripted Grade 1 lessons on silent e with error-correction scripts, two original decodable readers with a word-by-word decodability audit, a mastery check with decision rules, and a Grade 2 extension on dropping the e. Written in my own words, without any published program's routines or materials.",
+    card: "A structured literacy sample: a Kindergarten bridge lesson, five scripted Grade 1 lessons on silent e with error-correction scripts, two original decodable readers with a word-by-word decodability audit, a mastery check with decision rules, and a Grade 2 extension on dropping the e. All routines and materials are original and are not drawn from any published program.",
     tags: ["Foundational skills", "Structured literacy", "Decodable text", "K–2"],
   },
 };
@@ -110,14 +110,14 @@ export const LABELS = {
 };
 
 export const PATHWAYS = [
-  { file: "path-curriculum.html", name: "Curriculum & ELA", for: "Core ELA and K–12 curriculum development roles",
+  { file: "path-curriculum.html", name: "Curriculum and ELA", for: "Core ELA and K–12 curriculum development roles",
     first: ["ws2", "ws1", "ws6"], also: ["ws14", "ws3", "ws4", "ws5", "ws13", "ws12", "ws11"] },
-  { file: "path-editorial-qa.html", name: "Editorial QA", for: "Curriculum editorial quality assurance and review roles",
+  { file: "path-editorial-qa.html", name: "Editorial Quality Assurance", for: "Curriculum editorial quality assurance and review roles",
     first: ["ws7", "ws6", "ws1"], also: ["ws10", "ws2"] },
-  { file: "path-qa-leadership.html", name: "QA leadership", for: "Editorial quality assurance leadership and content operations roles",
+  { file: "path-qa-leadership.html", name: "Quality Assurance Leadership", for: "Editorial quality assurance leadership and content operations roles",
     first: ["ws8", "ws7", "ws9"], also: ["ws6"] },
-  { file: "path-instructional-design.html", name: "Instructional design", for: "Research-informed eLearning, blended and adult learning design roles",
+  { file: "path-instructional-design.html", name: "Instructional Design", for: "Research-informed eLearning, blended and adult learning design roles",
     first: ["ws13", "ws12", "ws9"], also: ["ws11", "ws7", "ws10"] },
-  { file: "path-ai-evaluation.html", name: "AI evaluation", for: "Educational content evaluation and AI-output review roles",
+  { file: "path-ai-evaluation.html", name: "AI Content Evaluation", for: "Educational content evaluation and AI-output review roles",
     first: ["ws10", "ws7", "ws6"], also: ["ws4"] },
 ];

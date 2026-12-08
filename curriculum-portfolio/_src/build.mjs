@@ -33,9 +33,9 @@ const PAGES = join(HERE, "pages");
 const PARTIALS = join(HERE, "partials");
 const args = new Set(process.argv.slice(2));
 const BASE = "https://bzafranks.github.io/curriculum-portfolio/";
-const NAME = "Barbara Zá Franks, EdD";
+const NAME = "Barbara Zá Franks, Ed.D.";
 const EMAIL = "bzafranks@gmail.com";
-const VERSION = "Version 1.0 · November 2026";
+const VERSION = "Version 1.1 · December 2026 editorial revision";
 
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -114,7 +114,7 @@ function layout(file, meta, body) {
     <nav class="nav" aria-label="Curriculum portfolio">
       <a class="brand" href="index.html">
         <span class="logo" aria-hidden="true">BF</span>
-        <span class="brand-text"><span class="brand-title">${esc(NAME)}</span><span class="brand-sub">Curriculum Development · Instructional Design · Editorial QA</span></span>
+        <span class="brand-text"><span class="brand-title">${esc(NAME)}</span><span class="brand-sub">Curriculum Development · Instructional Design · Editorial Quality Assurance</span></span>
       </a>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
       <ul class="nav-links">${navHtml}</ul>
@@ -133,11 +133,7 @@ ${scrollRegions(expand(body))}
         <div>
           <h2 class="footer-h">This section</h2>
           <ul>
-            <li><a href="index.html">Overview</a></li>
-            <li><a href="work-samples.html">All work samples</a></li>
-            <li><a href="how-i-design.html">Design methodology</a></li>
-            <li><a href="references.html">References and rights</a></li>
-            <li><a href="downloads.html">Downloads</a></li>
+${NAV.map(([h, t]) => `            <li><a href="${h}">${t}</a></li>`).join("\n")}
           </ul>
         </div>
         <div>
@@ -149,7 +145,7 @@ ${scrollRegions(expand(body))}
         </div>
       </div>
       <p class="c-foot-note">${esc(DISCLOSURE)} All texts, items and characters are original. No proprietary curriculum, internal assessment items, confidential employer information or student data appear in this section.</p>
-      <div class="footer-bottom">${VERSION} · © ${esc(NAME)}</div>
+      <div class="footer-bottom">${VERSION} · © 2026 ${esc(NAME)} All rights reserved.</div>
     </div>
   </footer>
   <script src="../assets/js/portfolio.js"></script>${meta.script ? `\n  <script src="${meta.script}"></script>` : ""}
@@ -189,7 +185,7 @@ if (args.has("--pdf")) {
     await page.emulateMedia({ media: "print" });
     await page.pdf({ path: out, format: "Letter", printBackground: true, margin: { top: "0.6in", bottom: "0.7in", left: "0.6in", right: "0.6in" },
       displayHeaderFooter: true, headerTemplate: "<span></span>",
-      footerTemplate: `<div style="font-size:8px;width:100%;padding:0 0.6in;color:#555;display:flex;justify-content:space-between;font-family:Segoe UI,Arial,sans-serif"><span>${esc(NAME)} · Independent demonstration sample</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>` });
+      footerTemplate: `<div style="font-size:8px;width:100%;padding:0 0.6in;color:#555;display:flex;justify-content:space-between;font-family:Segoe UI,Arial,sans-serif"><span>${esc(NAME)} · ${EMAIL} · Independent demonstration sample · ${VERSION}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>` });
   };
   const singles = {};
   for (const { f, meta } of built) {

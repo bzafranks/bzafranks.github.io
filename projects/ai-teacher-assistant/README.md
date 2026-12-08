@@ -1,7 +1,7 @@
 # AI Teacher Assistant Platform
 ### An AI-Powered Productivity & Instructional Support System for K–12 Educators
 
-Project #9 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, EdD
+Project #9 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, Ed.D.
 , and the first product in the **AI for Education Innovation Suite**. Built on the portfolio's
 shared design system; deployed at **https://bzafranks.github.io/projects/ai-teacher-assistant/**.
 
@@ -72,5 +72,5 @@ software, lead AI innovation in teaching and learning, and create commercially v
 technology — the first product in an integrated **AI for Education Innovation Suite**.
 
 ---
-*© Barbara Zá Franks, EdD. A product prototype created for demonstration; all AI is simulated and all
+*© Barbara Zá Franks, Ed.D. A product prototype created for demonstration; all AI is simulated and all
 figures are illustrative.*

@@ -31,12 +31,12 @@ export const meta = {
   pdfFile: "Franks-Public-Sector-AI-Workforce-Capability-Portfolio-v1.0.pdf",
   title: "AI Workforce Development & Digital Transformation Portfolio",
   seoDescription:
-    "Barbara Zá Franks, EdD: AI learning architect and workforce development strategist. Learning systems, AI capability frameworks and evaluation for public service digital transformation.",
+    "Barbara Zá Franks, Ed.D.: AI learning architect and workforce development strategist. Learning systems, AI capability frameworks and evaluation for public service digital transformation.",
 };
 
 export const person = {
-  name: "Barbara Zá Franks, EdD",
-  shortName: "Barbara Zá Franks, EdD",
+  name: "Barbara Zá Franks, Ed.D.",
+  shortName: "Barbara Zá Franks, Ed.D.",
   title: "AI Learning Architect · Workforce Development Strategist · Digital Transformation Consultant",
   supporting: "Education Executive · Learning Experience Designer · AI-Enabled Learning Systems Specialist",
   location: "Freeport, Grand Bahama, The Bahamas",
@@ -62,7 +62,7 @@ export const hero = {
   positioning:
     "I design, build and evaluate learning systems at scale, and I have led institutions through change. My work joins learning science, assessment architecture, analytics and executive leadership. That combination helps public institutions turn AI tools into real workforce capability.",
   credentials: [
-    { label: "Doctorate of Education in Leadership", ev: "A", src: CV },
+    { label: "Doctor of Education in Leadership", ev: "A", src: CV },
     { label: "18 years in education & learning leadership", ev: "A", src: CV },
     { label: "Former Chief Academic Officer, multi-campus network", ev: "A", src: CV },
     { label: "Bahamian professional based in Freeport", ev: "A", src: CV },
@@ -292,7 +292,7 @@ export const caseStudies = [
     evidence: [
       { num: "Multi-year", label: "research agenda on workforce readiness & outcomes", src: CV },
       { num: "Mixed-methods", label: "survey, interview & data-analysis studies", src: CV },
-      { num: "EdD", label: "doctoral qualitative research on leadership & retention", src: CV },
+      { num: "Ed.D.", label: "doctoral qualitative research on leadership & retention", src: CV },
     ],
     competencies: ["Training needs assessment", "Evaluation design", "Survey & interview methods", "Research ethics", "Evidence-based recommendations"],
     application: [
@@ -495,13 +495,13 @@ export const engagement = {
 /* ---------------- SECTION 9: PROFILE ---------------- */
 export const profile = {
   bio: [
-    "Barbara Zá Franks, EdD, is a Bahamian education executive and AI learning architect based in Freeport, Grand Bahama. Over 18 years she has worked across K–12, online and international education, moving from the classroom to Chief Academic Officer of a multi-campus international school network.",
+    "Barbara Zá Franks, Ed.D., is a Bahamian education executive and AI learning architect based in Freeport, Grand Bahama. Over 18 years she has worked across K–12, online and international education, moving from the classroom to Chief Academic Officer of a multi-campus international school network.",
     "She currently owns K–12 Language Arts programming for 50+ Alpha Schools campuses at 2 Hour Learning, with responsibility spanning curriculum, assessment, intervention, analytics and AI-generated learning systems, working alongside learning science, product and engineering teams. As Chief Research Officer (consulting) at Virtuous Sea Corporation, she leads applied research on workforce readiness and labour-market trends.",
-    "Earlier, she held executive roles with KnowledgeLink, including Chief Academic Officer, Regional Dean and Academic Dean. In those roles she led policy, quality assurance and faculty development across campuses in China and an online U.S. diploma program, and she later served as Head of School in Anguilla. She holds a Doctorate of Education in Leadership.",
+    "Earlier, she held executive roles with KnowledgeLink, including Chief Academic Officer, Regional Dean and Academic Dean. In those roles she led policy, quality assurance and faculty development across campuses in China and an online U.S. diploma program, and she later served as Head of School in Anguilla. She holds a Doctor of Education in Leadership.",
     "She is committed to contributing her experience to national development: helping Bahamian institutions prepare their people for AI-driven change, responsibly and measurably.",
   ],
   education: [
-    { deg: "Doctorate of Education (EdD) in Leadership", inst: "American College of Education", yr: "2025" },
+    { deg: "Doctor of Education (Ed.D.) in Leadership", inst: "American College of Education", yr: "2025" },
     { deg: "Master of Education (MEd) in Educational Leadership", inst: "American College of Education", yr: "2014" },
     { deg: "Bachelor of Arts in International Relations", inst: "Lynn University", yr: "2004" },
     { deg: "Teacher & educational administration credentials: DC Elementary Education; DC Administrative Services (K–12 Principal / Assistant Principal)", inst: "Incl. Post-Baccalaureate Teaching Certification, Moreland University (2016)", yr: "2014–2016" },

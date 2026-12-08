@@ -1,7 +1,7 @@
 # AI Curriculum Authoring Studio
 ### A Complete AI-Powered Platform for Designing Curriculum, Learning Experiences & Digital Instruction
 
-Project #10 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, EdD
+Project #10 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, Ed.D.
 , part of the **AI for Education Innovation Suite**. Built on the portfolio's shared design
 system; deployed at **https://bzafranks.github.io/projects/ai-curriculum-studio/**.
 
@@ -68,5 +68,5 @@ while reducing development time, and translate instructional-design expertise in
 viable educational technology.
 
 ---
-*© Barbara Zá Franks, EdD. A platform prototype for demonstration; all AI is simulated and sample
+*© Barbara Zá Franks, Ed.D. A platform prototype for demonstration; all AI is simulated and sample
 curriculum is illustrative.*

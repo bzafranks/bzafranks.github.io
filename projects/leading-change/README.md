@@ -64,5 +64,5 @@ transformation, build sustainable implementation strategies, align people/proces
 executive tools for monitoring change — for ministries, districts, universities, and school networks.
 
 ---
-*© Barbara Zá Franks, EdD. A framework created for demonstration; research-informed, with illustrative
+*© Barbara Zá Franks, Ed.D. A framework created for demonstration; research-informed, with illustrative
 transformation scenarios.*

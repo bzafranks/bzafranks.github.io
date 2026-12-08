@@ -13,7 +13,7 @@
 
 **Innovative Learning Solutions for Schools, Districts, Ministries of Education, and EdTech Organizations.**
 
-The **personal professional portfolio of Barbara Zá Franks, EdD** — educator, instructional
+The **personal professional portfolio of Barbara Zá Franks, Ed.D.** — educator, instructional
 designer, curriculum developer, and academic leader (President & CEO of D.R.E.A.M. Learning
 Solutions, a separate organization with its own website). A growing collection of complete
 instructional-design and instructional-leadership solutions, all built on one shared design
