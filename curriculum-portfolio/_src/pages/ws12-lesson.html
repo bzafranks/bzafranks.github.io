@@ -1,0 +1,39 @@
+<!--meta {"title": "Cause and Effect, One Link at a Time: self-paced lesson", "desc": "A working self-paced Grade 4 digital lesson: worked example, guided practice with hints, a mastery check on a new text, a targeted reteach and a second form.", "nav": "work-samples.html", "script": "cp-lesson.js"} -->
+<section class="c-hero">
+  <div class="container">
+    <p class="eyebrow">WS12 · Working self-paced lesson · Grade 4 · about 20 minutes</p>
+    <h1>Cause and Effect, One Link at a Time</h1>
+    <p>This is the student's view. Work through it as a student would, or open the Designer view below to jump to any screen and watch what the platform records.</p>
+    <p><a href="ws12-elearning.html">← Back to the design document</a></p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="l-frame">
+      <div class="l-top">
+        <ol class="l-steps" id="lesson-steps" aria-label="Lesson steps">
+          <li>Start</li><li>Learn</li><li>Quick check</li><li>Build a chain</li><li>Write it</li><li>Mastery check</li><li>Finish</li>
+        </ol>
+        <p class="l-pct" id="lesson-pct"></p>
+      </div>
+      <div id="lesson" class="l-body"></div>
+      <p class="visually-hidden" id="lesson-live" aria-live="polite"></p>
+      <noscript><p class="prose">This lesson needs JavaScript. The full storyboard and item bank are in the <a href="ws12-elearning.html">design document</a>.</p></noscript>
+    </div>
+    <details class="c-lesson l-designer">
+      <summary>Designer view: jump to a screen and see what the platform records (<span id="lesson-log-count">0</span> events)</summary>
+      <div>
+        <p class="prose">Every interaction writes an event in an xAPI-style shape (actor, verb, object, result). In a real deployment these would go to the platform's learning record store; here they stay in this browser and disappear when you reload. The full specification is in the <a href="ws12-elearning.html#data">design document</a>.</p>
+        <p><label for="lesson-jump"><strong>Jump to:</strong></label>
+          <select id="lesson-jump">
+            <option value="">Choose a screen…</option>
+            <option value="0">1 · Start</option><option value="1">2 · Learn (worked example)</option><option value="2">3 · Quick check</option>
+            <option value="3">4 · Build a chain (hints and shown answers)</option><option value="4">5 · Write it</option>
+            <option value="5">6 · Mastery check, form A</option><option value="reteach">Reteach branch (example: effect before cause)</option><option value="formB">6b · Mastery check, form B</option>
+          </select></p>
+        <pre class="l-log" id="lesson-log" tabindex="0" aria-label="Event log"></pre>
+      </div>
+    </details>
+    {{DISCLOSURE}}
+  </div>
+</section>

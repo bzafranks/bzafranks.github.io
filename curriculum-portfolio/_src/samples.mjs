@@ -78,6 +78,13 @@ export const SAMPLES = {
     card: "A process for adapting curriculum with community input, shown on the Grade 4 unit and Grand Bahama ecosystems: a stakeholder map, a consultation guide and a feedback-to-decision log. Paired with a 90-minute workshop: facilitator guide, slide outline, participant materials, classroom look-fors and follow-up coaching. Example feedback is labeled illustrative, and no community voices are invented.",
     tags: ["Co-design", "Culturally responsive curriculum", "Teacher PD"],
   },
+  ws12: {
+    n: "WS12", file: "ws12-elearning.html", label: "rep",
+    title: "Cause and Effect, One Link at a Time: A Self-Paced Digital Lesson",
+    hook: "A Grade 4 lesson a student completes alone, with mastery checks and a reteach branch.",
+    card: "A working self-paced lesson for Grade 4 students on cause-and-effect chains in science texts. A worked example, guided practice with hints, a mastery check on a new text, a reteach chosen by the student's error and a parallel second form. Includes the storyboard, feedback design, item bank, data specification and QA test paths.",
+    tags: ["Self-paced eLearning", "Mastery learning", "Branching feedback", "xAPI-style data"],
+  },
 };
 
 export const LABELS = {
@@ -90,13 +97,13 @@ export const LABELS = {
 
 export const PATHWAYS = [
   { file: "path-curriculum.html", name: "Curriculum & ELA", for: "Core ELA and K–12 curriculum development roles",
-    first: ["ws2", "ws1", "ws6"], also: ["ws3", "ws4", "ws5", "ws11"] },
+    first: ["ws2", "ws1", "ws6"], also: ["ws3", "ws4", "ws5", "ws12", "ws11"] },
   { file: "path-editorial-qa.html", name: "Editorial QA", for: "Curriculum editorial QA and review roles",
     first: ["ws7", "ws6", "ws1"], also: ["ws10", "ws2"] },
   { file: "path-qa-leadership.html", name: "QA leadership", for: "Editorial QA lead and content operations roles",
     first: ["ws8", "ws7", "ws9"], also: ["ws6"] },
-  { file: "path-instructional-design.html", name: "Instructional design", for: "Adult, online and blended learning design roles",
-    first: ["ws9", "ws11", "ws7"], also: ["ws10"] },
+  { file: "path-instructional-design.html", name: "Instructional design", for: "eLearning, online, blended and adult learning design roles",
+    first: ["ws12", "ws9", "ws11"], also: ["ws7", "ws10"] },
   { file: "path-ai-evaluation.html", name: "AI evaluation", for: "Education evaluator and AI-output review roles",
     first: ["ws10", "ws7", "ws6"], also: ["ws4"] },
 ];
