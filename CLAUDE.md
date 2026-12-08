@@ -1,7 +1,7 @@
 # Instructions for AI assistants working in this repository
 
 1. Follow `EDITORIAL_STYLE_GUIDE.md` for all writing, including page text, metadata, accessibility labels, PDFs and documentation. Follow `STYLE_GUIDE.md` for visual design.
-2. The author's name is "Barbara Zá Franks, Ed.D." (curriculum portfolio and CV; other sections still use "EdD" pending the author's decision). Never combine "Dr." with the degree. The degree is "Doctor of Education in Leadership".
+2. The author's name is always "Barbara Zá Franks, Ed.D." across the whole site, the CV and all PDFs. Never combine "Dr." with the degree. The degree is "Doctor of Education in Leadership".
 3. Apply the register that fits the audience. Keep student-facing materials developmentally appropriate. Never edit unedited AI outputs or prompts presented as evaluation evidence (WS7, WS10).
 4. Do not invent experience, credentials, outcomes, clients, implementation data or research findings. Verify biographical statements against the CV in `assets/docs/`. Verify every citation and standard before adding it.
 5. Do not claim accessibility conformance, assessment validity or learner outcomes that have not been established.

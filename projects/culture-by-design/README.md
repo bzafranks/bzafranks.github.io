@@ -66,5 +66,5 @@ assessments, and translate organizational psychology into scalable systems — f
 HR teams, and school networks.
 
 ---
-*© Barbara Zá Franks, EdD. A framework created for demonstration; research-informed, with illustrative
+*© Barbara Zá Franks, Ed.D. A framework created for demonstration; research-informed, with illustrative
 culture surveys & scenarios.*

@@ -66,5 +66,5 @@ accreditation with strategic school improvement — for ministries, accreditatio
 universities, and international schools.
 
 ---
-*© Barbara Zá Franks, EdD. A framework created for demonstration; research-informed, with illustrative
+*© Barbara Zá Franks, Ed.D. A framework created for demonstration; research-informed, with illustrative
 standards & evidence.*

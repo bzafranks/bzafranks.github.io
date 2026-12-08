@@ -67,5 +67,5 @@ competency-based certification systems, create scalable development pathways, in
 simulation-based practice, and lead leadership capacity-building at school, district, and national levels.
 
 ---
-*© Barbara Zá Franks, EdD. An academy created for demonstration; research-informed, with illustrative
+*© Barbara Zá Franks, Ed.D. An academy created for demonstration; research-informed, with illustrative
 courses and scenarios.*

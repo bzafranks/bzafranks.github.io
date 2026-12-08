@@ -3,7 +3,7 @@
 **Educational Leadership & School Improvement Suite · Leadership Project #14**
 A comprehensive leadership framework for **digital transformation, AI readiness, and educational innovation** — six strategic pillars, a future-readiness diagnostic, AI-readiness leadership, future skills, innovation culture, technology leadership, and a six-phase transformation roadmap. Bridges the Leadership Suite and the AI for Education Innovation Suite.
 
-Part of the portfolio of **Barbara Zá Franks, EdD**, built on the shared portfolio design system.
+Part of the portfolio of **Barbara Zá Franks, Ed.D.**, built on the shared portfolio design system.
 
 🔗 **Live:** https://bzafranks.github.io/projects/future-ready-schools/
 
@@ -63,4 +63,4 @@ Deeper integration with the AI for Education Innovation Suite tools, a technolog
 
 Demonstrates the ability to design enterprise-scale leadership frameworks that prepare educational organizations for digital transformation, AI integration, and the future of learning — aligning technology investment with educational outcomes, equity, and ethics. Suitable for ministries, districts, universities, and international school networks.
 
-© Barbara Zá Franks, EdD · All data is illustrative sample data for demonstration.
+© Barbara Zá Franks, Ed.D. · All data is illustrative sample data for demonstration.

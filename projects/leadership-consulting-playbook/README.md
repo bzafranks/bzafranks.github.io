@@ -3,7 +3,7 @@
 **Educational Leadership & School Improvement Suite · CAPSTONE · Project #15**
 A comprehensive **consulting methodology for leading sustainable educational transformation** — from initial diagnosis through long-term sustainability. The capstone of the Leadership Suite: it integrates every major framework into one coherent transformation strategy, the way world-class firms partner with ministries and school systems.
 
-Part of the portfolio of **Barbara Zá Franks, EdD**, built on the shared portfolio design system.
+Part of the portfolio of **Barbara Zá Franks, Ed.D.**, built on the shared portfolio design system.
 
 🔗 **Live:** https://bzafranks.github.io/projects/leadership-consulting-playbook/
 
@@ -66,4 +66,4 @@ Add the Future-Ready Schools Framework to the solutions hub; client-workspace sa
 
 As the capstone, it demonstrates the ability to lead large-scale educational transformation from strategy through implementation — integrating leadership, organizational development, and innovation into one cohesive model suitable for ministries, districts, school networks, universities, foundations, and consulting firms.
 
-© Barbara Zá Franks, EdD · All data is illustrative sample data for demonstration.
+© Barbara Zá Franks, Ed.D. · All data is illustrative sample data for demonstration.

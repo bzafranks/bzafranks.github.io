@@ -64,5 +64,5 @@ accountability structures, and lead long-term organizational transformation — 
 boards, and universities.
 
 ---
-*© Barbara Zá Franks, EdD. A framework created for demonstration; research-informed, with illustrative
+*© Barbara Zá Franks, Ed.D. A framework created for demonstration; research-informed, with illustrative
 strategic plans & data.*

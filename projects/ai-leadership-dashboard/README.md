@@ -1,7 +1,7 @@
 # AI School Leadership Dashboard
 ### An AI-Powered Decision Intelligence Platform for School Leaders
 
-Project #11 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, EdD
+Project #11 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, Ed.D.
 , part of the **AI for Education Innovation Suite**. Built on the portfolio's shared design
 system; deployed at **https://bzafranks.github.io/projects/ai-leadership-dashboard/**.
 
@@ -72,5 +72,5 @@ leadership with analytics and predictive intelligence, and lead digital-transfor
 enterprise edtech for schools, districts, and ministries.
 
 ---
-*© Barbara Zá Franks, EdD. A platform prototype created for demonstration; all data is fictional and
+*© Barbara Zá Franks, Ed.D. A platform prototype created for demonstration; all data is fictional and
 all figures are illustrative.*

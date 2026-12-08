@@ -77,6 +77,6 @@ Curriculum portfolio, December 2026 editorial revision (Version 1.1). Audited 8 
 
 ## 6. Items requiring the author's decision
 
-1. **Credential outside the curriculum portfolio.** The main site and the public-sector AI section still use "Barbara Zá Franks, EdD". The degree wording there has been restored to "Doctor of Education in Leadership".
+1. **Credential outside the curriculum portfolio.** Resolved at the author's direction: "Barbara Zá Franks, Ed.D." now appears across the whole site (main pages, project pages, the public-sector AI section and its PDF). Degree entries read "Doctor of Education (Ed.D.) in Leadership".
 2. **Email outside the curriculum portfolio.** The main site and the public-sector AI section keep their current addresses, as instructed on 8 December. No address was changed outside the portfolio.
 3. **Student handouts.** The two printable student handouts carry no contact footer, which is appropriate for student materials.

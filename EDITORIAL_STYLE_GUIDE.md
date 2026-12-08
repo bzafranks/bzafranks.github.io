@@ -33,7 +33,7 @@ Different audiences require different registers. Do not impose the professional 
 
 ## 3. Name, credentials and identity
 
-- The author's name is **Barbara Zá Franks, Ed.D.** in the curriculum portfolio and the CV; other sections of the site still use "EdD" pending the author's decision. Do not combine "Dr." with the degree. After the full name in running text, set off the degree with commas: "Barbara Zá Franks, Ed.D., is ...".
+- The author's name is **Barbara Zá Franks, Ed.D.** across the whole site, the CV and all PDFs. Do not combine "Dr." with the degree. After the full name in running text, set off the degree with commas: "Barbara Zá Franks, Ed.D., is ...".
 - The formal degree designation is **Doctor of Education in Leadership**; in degree lists, "Doctor of Education (Ed.D.) in Leadership".
 - Contact email in the curriculum portfolio: bzafranks@gmail.com.
 - In possessive constructions, prefer "the portfolio of Barbara Zá Franks, Ed.D." to an apostrophe after the degree.
