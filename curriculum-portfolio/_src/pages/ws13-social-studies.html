@@ -20,15 +20,15 @@
   <div class="c-look"><strong>Recommended starting point:</strong> the <a href="ws13-lesson.html">working lesson</a>, with the student tools enabled. Classifying a service as a good in the mastery check demonstrates how the "More help" screen returns the student to the video. The <a href="#script">video script</a> and <a href="#hints">hint design</a> follow below.</div>
 
   <h2>1. Challenge</h2>
-  <p class="prose">The other samples are mostly teacher-led, and <a href="ws12-elearning.html">WS12</a> is a self-paced lesson for fourth graders who can read a full passage on their own. A second grader learning online alone is a harder design problem. Many are still building decoding, so the lesson cannot depend on reading. They will not ask for help, so help has to be offered before they need it and opened for them when they stumble. They cannot judge their own readiness, so the lesson has to decide, and when the answer is "not yet" it has to send them somewhere that actually teaches, not just back to the start.</p>
-  <p class="prose">I chose an economics topic from the elementary social studies strand because it is concrete, it connects to the student's own street, and its errors are predictable enough to design feedback around.</p>
+  <p class="prose">The other samples are mostly teacher-led, and <a href="ws12-elearning.html">WS12</a> is a self-paced lesson for fourth graders who can read a full passage on their own. A second-grade student learning online independently presents a more demanding design problem. Many such students are still developing decoding skills, so the lesson cannot depend on reading. Young learners rarely request help, so support must be offered before it is needed and opened automatically after an error. They cannot yet judge their own readiness, so the lesson must make that determination, and when a student has not reached mastery, the lesson must direct the student to targeted instruction rather than simply back to the beginning.</p>
+  <p class="prose">I chose an economics topic from the elementary social studies strand because it is concrete, it connects to the student's own street, and its common errors are predictable enough to inform targeted feedback.</p>
 
   <h2>2. Learner and context</h2>
   <ul class="prose">
     <li><strong>Who:</strong> Grade 2 and Grade 3 students, including students still decoding at a Grade 1 level and multilingual learners. The video carries the teaching, so a student who cannot yet read the story can still learn the idea.</li>
-    <li><strong>Where:</strong> a home-based online course or a classroom rotation. Either way no adult is available during the lesson, and some students will be on a parent's phone or a shared tablet.</li>
+    <li><strong>Where:</strong> a home-based online course or a classroom rotation. In either setting, no adult is available during the lesson, and some students will be on a parent's phone or a shared tablet.</li>
     <li><strong>What they know:</strong> everyday words like store, buy and job. They have not been taught the terms <em>good</em> or <em>service</em>.</li>
-    <li><strong>Constraints:</strong> must work with a keyboard, touch and a screen reader; must not depend on sound (some students will have it muted); no saved login, so settings reset each visit; reading level of all student text held to short sentences and common words.</li>
+    <li><strong>Constraints:</strong> must work with a keyboard, touch and a screen reader; must not depend on sound, as some devices will be muted; no saved login, so settings reset each visit; reading level of all student text held to short sentences and common words.</li>
   </ul>
 
   <h2>3. Objective and mastery rules</h2>
@@ -125,7 +125,7 @@
   </div></details>
 
   <h2 id="access">7. Accessibility features students can see</h2>
-  <p class="prose">Accessibility in this lesson is not hidden in settings. A toolbar labeled "My tools" sits above every screen, the first screen teaches what each tool does, and the platform records which tools students use so a teacher can see who relies on them.</p>
+  <p class="prose">Accessibility features in this lesson are visible rather than located in a settings menu. A toolbar labeled "My tools" appears above every screen, the first screen teaches what each tool does, and the platform records which tools students use so that a teacher can identify which students rely on them.</p>
   <div class="table-scroll"><table class="c-table">
     <thead><tr><th scope="col">Feature</th><th scope="col">Who it helps</th><th scope="col">How it is built</th><th scope="col">WCAG 2.2 reference</th></tr></thead>
     <tbody>
@@ -140,10 +140,10 @@
       <tr><th scope="row">Not color alone; no timer</th><td>Color-blind students; anyone who works slowly</td><td>Right and wrong are shown by a check mark, a strike-through and words, not only green and orange. Nothing is timed.</td><td>1.4.1 Use of Color; 2.2.1 Timing Adjustable</td></tr>
     </tbody>
   </table></div>
-  <p class="prose muted">Checked against WCAG 2.2 AA as a reference (contrast, keyboard, focus visible, reflow at 320 px). This is a design check, not a certification. A real release would also need testing with students who use assistive technology.</p>
+  <p class="prose muted">Checked against WCAG 2.2 AA as a reference (contrast, keyboard, focus visible, reflow at 320 px). This is a design check, not a certification. A production release would also require testing with students who use assistive technology.</p>
 
   <h2 id="data">8. Data specification</h2>
-  <p class="prose">The lesson writes one event per interaction in an xAPI-style shape: actor, verb, object and an optional result. In the portfolio the events stay in the browser and show in the Designer view under the lesson.</p>
+  <p class="prose">The lesson writes one event per interaction in an xAPI-style shape: actor, verb, object and an optional result. In the portfolio, the events remain in the browser and are displayed in the Designer view beneath the lesson.</p>
   <div class="table-scroll"><table class="c-table">
     <thead><tr><th scope="col">Verb</th><th scope="col">When</th><th scope="col">Result fields</th><th scope="col">Who uses it</th></tr></thead>
     <tbody>
