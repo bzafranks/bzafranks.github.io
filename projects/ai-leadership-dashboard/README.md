@@ -72,5 +72,5 @@ leadership with analytics and predictive intelligence, and lead digital-transfor
 enterprise edtech for schools, districts, and ministries.
 
 ---
-*© Dr. Barbara Z. Franks. A platform prototype created for demonstration; all data is fictional and
+*© Dr. Barbara Zá Franks. A platform prototype created for demonstration; all data is fictional and
 all figures are illustrative.*

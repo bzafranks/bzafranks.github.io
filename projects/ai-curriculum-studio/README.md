@@ -68,5 +68,5 @@ while reducing development time, and translate instructional-design expertise in
 viable educational technology.
 
 ---
-*© Dr. Barbara Z. Franks. A platform prototype for demonstration; all AI is simulated and sample
+*© Dr. Barbara Zá Franks. A platform prototype for demonstration; all AI is simulated and sample
 curriculum is illustrative.*

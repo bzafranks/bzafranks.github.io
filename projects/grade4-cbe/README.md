@@ -73,4 +73,4 @@ schools and ministries.
 
 ---
 *Curriculum outcomes © Bahamas Ministry of Education (2022–2027), used for educational
-demonstration with fidelity. System design © Dr. Barbara Z. Franks.*
+demonstration with fidelity. System design © Dr. Barbara Zá Franks.*

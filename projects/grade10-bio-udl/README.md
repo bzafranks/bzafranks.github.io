@@ -76,4 +76,4 @@ learners without compromising rigor.
 
 ---
 *Curriculum outcomes © Bahamas Ministry of Education (2010), used for educational demonstration
-with fidelity. System design © Dr. Barbara Z. Franks.*
+with fidelity. System design © Dr. Barbara Zá Franks.*

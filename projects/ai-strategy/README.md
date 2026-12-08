@@ -2,7 +2,7 @@
 ### A National Vision for Responsible, Equitable, and Transformative AI Integration
 
 Project #8 — the **capstone** — in the Curriculum Innovation & Instructional Design Portfolio of
-Dr. Barbara Z. Franks (Instructional Leadership pillar). Built on the portfolio's shared design
+Dr. Barbara Zá Franks (Instructional Leadership pillar). Built on the portfolio's shared design
 system; deployed at **https://bzafranks.github.io/projects/ai-strategy/**.
 
 ## 📘 Project Overview
@@ -61,5 +61,5 @@ advance equity, and advise ministries and international organizations — thinki
 classroom to **system-level transformation**. It is the capstone that connects all eight projects.
 
 ---
-*© Dr. Barbara Z. Franks. A strategic framework created for demonstration; all figures are
+*© Dr. Barbara Zá Franks. A strategic framework created for demonstration; all figures are
 illustrative. Adaptable for other Caribbean education systems.*

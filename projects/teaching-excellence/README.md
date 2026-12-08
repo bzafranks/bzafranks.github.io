@@ -69,5 +69,5 @@ curriculum and instructional improvement — for ministries, districts, universi
 organizations.
 
 ---
-*© Dr. Barbara Z. Franks. A framework created for demonstration; research-informed, with illustrative
+*© Dr. Barbara Zá Franks. A framework created for demonstration; research-informed, with illustrative
 classroom scenarios.*

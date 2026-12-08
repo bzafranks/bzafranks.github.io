@@ -65,5 +65,5 @@ into instructional-design processes, scale content development across organizati
 educational expertise into commercially viable software.
 
 ---
-*© Dr. Barbara Z. Franks. A platform prototype for demonstration; all AI is simulated and content is
+*© Dr. Barbara Zá Franks. A platform prototype for demonstration; all AI is simulated and content is
 illustrative. Every asset requires human editorial review before publishing.*

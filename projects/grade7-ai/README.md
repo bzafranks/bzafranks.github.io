@@ -69,4 +69,4 @@ architect, or Chief Academic Officer.
 
 ---
 *Original content for demonstration. Standards reference the Common Core State Standards for
-Grade 7 ELA. © Dr. Barbara Z. Franks.*
+Grade 7 ELA. © Dr. Barbara Zá Franks.*

@@ -66,4 +66,4 @@ leadership, and advise ministries on educational data strategy — a flagship **
 Leadership** piece.
 
 ---
-*© Dr. Barbara Z. Franks. All data shown is illustrative and created for demonstration.*
+*© Dr. Barbara Zá Franks. All data shown is illustrative and created for demonstration.*

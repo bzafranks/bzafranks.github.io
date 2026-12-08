@@ -70,5 +70,5 @@ analytics responsibly, build MTSS/intervention management systems, translate dat
 human-centered AI for schools, and support equity through early identification and coordinated support.
 
 ---
-*© Dr. Barbara Z. Franks. A platform prototype for demonstration; all data is fictional and AI is
+*© Dr. Barbara Zá Franks. A platform prototype for demonstration; all data is fictional and AI is
 simulated. Recommendations are decision-support and require educator review.*

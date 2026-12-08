@@ -66,5 +66,5 @@ AI &amp; digital literacy into secondary education, build school–industry part
 system-level educational innovation supporting a national initiative.
 
 ---
-*© Dr. Barbara Z. Franks. A prototype vision; all data shown is illustrative and created for
+*© Dr. Barbara Zá Franks. A prototype vision; all data shown is illustrative and created for
 demonstration. Complements, and does not replace, the Bahamas Ministry of Education curriculum.*

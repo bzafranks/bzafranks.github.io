@@ -3,7 +3,7 @@
 **Educational Leadership & School Improvement Suite · Leadership Project #13 (L13)**
 A comprehensive **national strategy for building high-performing school leadership systems** — national standards, a leadership pipeline, a national academy, certification & licensure, succession planning, policy & governance, and a national leadership dashboard. Designed for implementation across an entire education system.
 
-Part of the portfolio of **Dr. Barbara Z. Franks**, built on the shared portfolio design system.
+Part of the portfolio of **Dr. Barbara Zá Franks**, built on the shared portfolio design system.
 
 🔗 **Live:** https://bzafranks.github.io/projects/national-leadership-excellence/
 
@@ -64,4 +64,4 @@ Configurable national-standards mapping (OECD/PSEL), region-level drill-through,
 
 Demonstrates the ability to design national-scale educational leadership strategies — standards, pipelines, academies, certification, succession, and governance — suitable for ministries of education, regional authorities, international development organizations, universities, and consulting firms.
 
-© Dr. Barbara Z. Franks · All data is illustrative sample data for demonstration.
+© Dr. Barbara Zá Franks · All data is illustrative sample data for demonstration.
