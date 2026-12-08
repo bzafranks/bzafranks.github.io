@@ -36,7 +36,7 @@ Different audiences require different registers. Do not impose the professional 
 - The author's name is always **Barbara Zá Franks, EdD**. Do not combine "Dr." with "EdD". After the full name in running text, set off the degree with commas: "Barbara Zá Franks, EdD, is ...".
 - In possessive constructions, prefer "the portfolio of Barbara Zá Franks, EdD" to an apostrophe after the degree.
 - A surname-only reference after first mention may use "Dr. Franks".
-- Biographical statements must match the current CV (`assets/docs/Dr-Barbara-Z-Franks-CV.pdf`). Do not invent experience, qualifications, outcomes, clients or implementation data.
+- Biographical statements must match the current CV (`assets/docs/Barbara-Za-Franks-CV.pdf`). Do not invent experience, qualifications, outcomes, clients or implementation data.
 
 ## 4. Terminology
 

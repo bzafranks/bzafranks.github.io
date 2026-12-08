@@ -43,7 +43,7 @@ export const person = {
   email: "barbara.franks@mydreamedu.org",
   linkedin: "https://www.linkedin.com/in/barbara-franks/",
   portrait: "../assets/img/barbara-franks.jpg",
-  cvPdf: "../assets/docs/Dr-Barbara-Z-Franks-CV.pdf",
+  cvPdf: "../assets/docs/Barbara-Za-Franks-CV.pdf",
   company: "D.R.E.A.M. Learning Solutions",
   companyRole: "Founder & Principal Consultant",
 };
