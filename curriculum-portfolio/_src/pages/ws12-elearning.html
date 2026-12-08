@@ -20,12 +20,12 @@
   <div class="c-look"><strong>Recommended starting point:</strong> the <a href="ws12-lesson.html">working lesson</a>. Selecting an incorrect answer in the mastery check demonstrates the targeted re-instruction branch, and the Designer view beneath the lesson displays the events recorded.</div>
 
   <h2>1. Challenge</h2>
-  <p class="prose">Samples 1 to 6 are teacher-led: a teacher monitors the class, identifies confusion and adjusts instruction accordingly. A self-paced lesson has none of that. Every explanation, hint and correction has to be written in advance, every incorrect response must lead to productive instruction, and the lesson has to decide on its own whether the student is ready to move on. This sample shows how I design for that, using one skill from the <a href="ws1-unit.html">Nature's Engineers unit</a>: building a cause-and-effect chain from a science text.</p>
+  <p class="prose">Samples 1 to 6 are teacher-led: a teacher monitors the class, identifies confusion and adjusts instruction accordingly. A self-paced lesson provides none of those supports. Every explanation, hint and correction must be written in advance, every incorrect response must lead to productive instruction, and the lesson must determine independently whether the student is ready to proceed. This sample demonstrates my design approach to that challenge, using one skill from the <a href="ws1-unit.html">Nature's Engineers unit</a>: building a cause-and-effect chain from a science text.</p>
 
   <h2>2. Learner and context</h2>
   <ul class="prose">
     <li><strong>Who:</strong> Grade 4 students reading on or near grade level. Students reading well below grade level use the Listen read-aloud for every passage, and the lesson tells them how on the first screen.</li>
-    <li><strong>When:</strong> assigned between Lesson 2 and Lesson 3 of the unit, during small-group rotation, so the teacher is busy with another group. It also serves students who missed Lesson 1.</li>
+    <li><strong>When:</strong> assigned between Lesson 2 and Lesson 3 of the unit, during small-group rotation, while the teacher works with another group. It also serves students who missed Lesson 1.</li>
     <li><strong>What they already know:</strong> they have read "One Dam, Many Neighbors" in class. They have <em>not</em> yet read "Builders Underground," which the mastery check uses, so the check measures transfer, not memory.</li>
     <li><strong>Constraints:</strong> no adult available to answer questions; shared devices, so no reliance on saved logins; must work with a keyboard and a screen reader; no audio files to maintain, so read-aloud comes from the site's text-to-speech.</li>
   </ul>
@@ -71,7 +71,7 @@
   </table></div>
 
   <h2 id="feedback">6. Feedback design</h2>
-  <p class="prose">Every wrong option was written to represent one of four predictable errors, so the feedback can name what went wrong instead of saying "try again," and the lesson can select re-instruction matched to the error.</p>
+  <p class="prose">Every distractor was written to represent one of four predictable errors, so the feedback can name what went wrong instead of saying "try again," and the lesson can select re-instruction matched to the error.</p>
   <div class="table-scroll"><table class="c-table">
     <thead><tr><th scope="col">Error tag</th><th scope="col">What the student did</th><th scope="col">Example wrong option</th><th scope="col">Targeted re-instruction if it is the most frequent error</th></tr></thead>
     <tbody>
@@ -101,7 +101,7 @@
   </div></details>
 
   <h2 id="data">7. Data specification</h2>
-  <p class="prose">The lesson writes one event per interaction in an xAPI-style shape: actor, verb, object and an optional result. A platform's learning record store would receive these; in the portfolio they stay in the browser and show in the Designer view under the lesson. The written response is never sent, only its length and the checklist count, because a fourth grader's writing does not need to leave the classroom to be useful.</p>
+  <p class="prose">The lesson writes one event per interaction in an xAPI-style shape: actor, verb, object and an optional result. A platform's learning record store would receive these; in the portfolio, they remain in the browser and are displayed in the Designer view beneath the lesson. The written response is never sent, only its length and the checklist count, because a fourth-grade student's writing does not need to leave the classroom to serve its purpose.</p>
   <div class="table-scroll"><table class="c-table">
     <thead><tr><th scope="col">Verb</th><th scope="col">When</th><th scope="col">Result fields</th><th scope="col">Who uses it</th></tr></thead>
     <tbody>
@@ -123,8 +123,8 @@
     <li><strong>No drag-and-drop.</strong> Ordering is done by choosing the next link, so it works with a keyboard, a switch or a screen reader.</li>
     <li><strong>Focus and announcements.</strong> Each new screen moves focus to its heading; feedback is announced through a polite live region; the step tracker marks the current step with <code>aria-current</code>.</li>
     <li><strong>Real form controls.</strong> Mastery items are radio groups inside fieldsets with legends, so each question is read with its choices.</li>
-    <li><strong>Read-aloud.</strong> Every passage and question can be heard with the Listen reader. No information is given only in color: wrong choices are also struck through and disabled, and results say "correct" or "not yet."</li>
-    <li><strong>No timer, no penalty for hints.</strong> Hints and shown answers are recorded so the teacher knows, but they do not lower the mastery score.</li>
+    <li><strong>Read-aloud.</strong> Every passage and question can be heard with the Listen reader. No information is given only in color: incorrect choices are also struck through and disabled, and results say "correct" or "not yet."</li>
+    <li><strong>No timer, no penalty for hints.</strong> Hints and shown answers are recorded for the teacher's information, but they do not lower the mastery score.</li>
     <li>Checked against WCAG 2.2 AA as a reference (contrast, keyboard, focus visible, reflow at 320 px). This is a design check, not a certification.</li>
   </ul>
 
@@ -145,8 +145,8 @@
 
   <h2>10. What I would do next</h2>
   <ul class="prose">
-    <li><strong>Pilot with five to eight students</strong> using think-aloud, watching for the screen where they slow down or guess.</li>
-    <li><strong>Item analysis after real use:</strong> any distractor almost no one chooses gets rewritten, and any item that most students who pass still miss gets reviewed for ambiguity.</li>
+    <li><strong>Pilot with five to eight students</strong> using think-aloud, observing the screens at which they slow down or guess.</li>
+    <li><strong>Item analysis after real use:</strong> any distractor that almost no student selects is rewritten, and any item that most passing students still miss is reviewed for ambiguity.</li>
     <li><strong>Teacher view:</strong> a one-screen summary per class listing who mastered, who was flagged and the most common error, built from the same events.</li>
     <li><strong>A short sequence:</strong> the same pattern for comparing two engineers (Lesson 3) and explaining a process (Lesson 4), so the mastery data builds across the unit.</li>
   </ul>

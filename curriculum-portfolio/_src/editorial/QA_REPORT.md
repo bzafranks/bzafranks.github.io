@@ -32,18 +32,23 @@ Framing and commentary now use complete sentences, precise terminology and measu
 
 ## Verification
 
-- **Internal links:** 690 checked, 0 broken.
+- **Internal links:** 703 checked, 0 broken.
 - **Pages:** every curriculum portfolio page loaded at 390 px and 1280 px with no horizontal overflow, no low-contrast text and no console errors.
 - **Interactive lesson:** all five WS13 learner paths pass at both widths.
 - **PDFs:** all rebuilt from the revised sources, so their content matches the website; a text scan finds no "Dr. Barbara" or "Z. Franks".
 
 ## Outstanding issues requiring clarification
 
-1. The AI drafts in WS7 and WS10 contain headings that skip a level (h2 to h4). Correcting this changes only markup, not the evidence text, but it touches preserved evidence and is therefore left for the author's decision.
-2. The review proposed "more than 18 years"; the CV states 18 years, and the site uses "18 years".
-3. The review's proposed wording used British spelling; the curriculum portfolio uses American English because it is aligned to U.S. standards, as the review itself recommends for U.S.-focused work.
-4. The CV file name (`Dr-Barbara-Z-Franks-CV.pdf`) still contains "Dr." and "Z". Renaming it would change a public link and is left unchanged unless the author asks.
-5. The review recommends a line-by-line revision of every work sample's body text. This pass revised all framing, titles, introductions, callouts and design commentary flagged by the review, but not every sentence of the 14 long design documents. A further section-by-section pass can follow if the author wishes.
+1. The review proposed "more than 18 years"; the CV states 18 years, and the site uses "18 years".
+2. The review's proposed wording used British spelling; the curriculum portfolio uses American English because it is aligned to U.S. standards, as the review itself recommends for U.S.-focused work.
+3. The CV file name (`Dr-Barbara-Z-Franks-CV.pdf`) still contains "Dr." and "Z". Renaming it would change a public link and is left unchanged unless the author asks.
+4. The CV PDF itself still reads "Doctor of Education", which is the formal degree title; it is a source document and was not regenerated.
+
+## Second revision pass
+
+- **Design documents WS1–WS14:** the challenge, design rationale and reflection prose was revised to the formal academic register (88 passages). Student-facing text, teacher materials and the AI evidence in WS7 and WS10 were not changed.
+- **Credentials:** "Doctor of Education" now reads "Doctorate of Education" on the landing page, About page, résumé and public-sector AI section, at the author's request.
+- **Heading structure:** a visually hidden h3 label now precedes each AI draft in WS7 and WS10, so the page outline no longer skips a level; the evidence partials are unchanged.
 
 ## Substantive changes requiring approval
 
