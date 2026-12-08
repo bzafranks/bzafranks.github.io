@@ -74,7 +74,7 @@ function expand(html) {
 
 const NAV = [
   ["index.html", "Overview"],
-  ["how-i-design.html", "How I design"],
+  ["how-i-design.html", "Methodology"],
   ["work-samples.html", "Work samples"],
   ["alignment.html", "Alignment"],
   ["references.html", "References"],
@@ -135,7 +135,7 @@ ${scrollRegions(expand(body))}
           <ul>
             <li><a href="index.html">Overview</a></li>
             <li><a href="work-samples.html">All work samples</a></li>
-            <li><a href="how-i-design.html">How I design</a></li>
+            <li><a href="how-i-design.html">Design methodology</a></li>
             <li><a href="references.html">References and rights</a></li>
             <li><a href="downloads.html">Downloads</a></li>
           </ul>
