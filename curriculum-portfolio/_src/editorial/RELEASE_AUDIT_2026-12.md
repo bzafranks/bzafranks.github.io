@@ -58,7 +58,7 @@ Version 1.1, December 2026 editorial revision. Audited 8 December 2026. This was
 ## 4. Unresolved factual or methodological concerns
 
 None identified in the portfolio text. Two items remain for the author's confirmation:
-- whether end-user review is part of the author's actual professional practice; the page currently describes it as part of the method and as planned for these samples
+- Resolved: the author confirmed that her work routinely undergoes human quality assurance review; the methodology now states this, and states that end-user review is planned for these samples
 - the Section 6 application materials, which are reviewed separately
 
 ## 5. Accessibility limitations
