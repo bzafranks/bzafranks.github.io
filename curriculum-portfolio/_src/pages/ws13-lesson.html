@@ -1,0 +1,49 @@
+<!--meta {"title": "Goods and Services on Maple Street: self-paced lesson", "desc": "A working self-paced Grade 2–3 social studies lesson: a captioned video, a hint on every practice answer, a mastery check that sends students back to the video for help, and a student accessibility toolbar.", "nav": "work-samples.html", "script": "cp-lesson-ss.js"} -->
+<section class="c-hero">
+  <div class="container">
+    <p class="eyebrow">WS13 · Working self-paced lesson · Grades 2–3 social studies · about 15 minutes</p>
+    <h1>Goods and Services on Maple Street</h1>
+    <p>This is the student's view. Work through it as a student would, or open the Designer view below to jump to any screen and watch what the platform records.</p>
+    <p><a href="ws13-social-studies.html">← Back to the design document</a></p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="l-frame">
+      <div class="l-top">
+        <ol class="l-steps" id="lesson-steps" aria-label="Lesson steps">
+          <li>Start</li><li>Watch</li><li>Sort it</li><li>Read and answer</li><li>Mastery check</li><li>Finish</li>
+        </ol>
+        <p class="l-pct" id="lesson-pct"></p>
+        <div class="l-tools" id="lesson-tools" role="toolbar" aria-label="My tools">
+          <p class="l-tools-h">My tools:</p>
+          <button type="button" class="l-tool" data-tool="read" aria-pressed="false">Read to me</button>
+          <button type="button" class="l-tool" data-size="1" aria-pressed="true" aria-label="Text size normal">A</button>
+          <button type="button" class="l-tool" data-size="2" aria-pressed="false" aria-label="Text size bigger">A+</button>
+          <button type="button" class="l-tool" data-size="3" aria-pressed="false" aria-label="Text size biggest">A++</button>
+          <button type="button" class="l-tool" data-tool="contrast" aria-pressed="false">High contrast</button>
+          <button type="button" class="l-tool" data-tool="spacing" aria-pressed="false">More space</button>
+        </div>
+      </div>
+      <div id="lesson" class="l-body"></div>
+      <p class="visually-hidden" id="lesson-live" aria-live="polite"></p>
+      <noscript><p class="prose">This lesson needs JavaScript. The full video script, storyboard and item bank are in the <a href="ws13-social-studies.html">design document</a>.</p></noscript>
+    </div>
+    <details class="c-lesson l-designer">
+      <summary>Designer view: jump to a screen and see what the platform records (<span id="lesson-log-count">0</span> events)</summary>
+      <div>
+        <p class="prose">Every interaction writes an event in an xAPI-style shape (actor, verb, object, result), including which tools the student turns on. In a real deployment these would go to the platform's learning record store; here they stay in this browser and disappear when you reload. The full specification is in the <a href="ws13-social-studies.html#data">design document</a>.</p>
+        <p><label for="lesson-jump"><strong>Jump to:</strong></label>
+          <select id="lesson-jump">
+            <option value="">Choose a screen…</option>
+            <option value="0">1 · Start (tools tour)</option><option value="1">2 · Watch (captioned video)</option><option value="2">3 · Sort it (a hint on every card)</option>
+            <option value="3">4 · Read and answer</option><option value="4">5 · Mastery check, form A</option>
+            <option value="help-svcAsGood">More help: called a service a good</option><option value="help-goodAsSvc">More help: called a good a service</option><option value="help-place">More help: named a place</option>
+            <option value="formB">5b · Mastery check, form B</option>
+          </select></p>
+        <pre class="l-log" id="lesson-log" tabindex="0" aria-label="Event log"></pre>
+      </div>
+    </details>
+    {{DISCLOSURE}}
+  </div>
+</section>
