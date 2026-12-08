@@ -6,6 +6,6 @@ out, *ins = sys.argv[1:]
 w = PdfWriter()
 for p in ins:
     w.append(p)
-w.add_metadata({"/Author": "Barbara Zá Franks, EdD", "/Title": out.rsplit("/", 1)[-1].replace(".pdf", "").replace("-", " ")})
+w.add_metadata({"/Author": "Barbara Zá Franks, Ed.D.", "/Title": out.rsplit("/", 1)[-1].replace(".pdf", "").replace("-", " ")})
 with open(out, "wb") as f:
     w.write(f)

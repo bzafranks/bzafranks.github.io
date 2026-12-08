@@ -62,7 +62,7 @@ export const hero = {
   positioning:
     "I design, build and evaluate learning systems at scale, and I have led institutions through change. My work joins learning science, assessment architecture, analytics and executive leadership. That combination helps public institutions turn AI tools into real workforce capability.",
   credentials: [
-    { label: "Doctorate of Education in Leadership", ev: "A", src: CV },
+    { label: "Doctor of Education in Leadership", ev: "A", src: CV },
     { label: "18 years in education & learning leadership", ev: "A", src: CV },
     { label: "Former Chief Academic Officer, multi-campus network", ev: "A", src: CV },
     { label: "Bahamian professional based in Freeport", ev: "A", src: CV },
@@ -497,11 +497,11 @@ export const profile = {
   bio: [
     "Barbara Zá Franks, EdD, is a Bahamian education executive and AI learning architect based in Freeport, Grand Bahama. Over 18 years she has worked across K–12, online and international education, moving from the classroom to Chief Academic Officer of a multi-campus international school network.",
     "She currently owns K–12 Language Arts programming for 50+ Alpha Schools campuses at 2 Hour Learning, with responsibility spanning curriculum, assessment, intervention, analytics and AI-generated learning systems, working alongside learning science, product and engineering teams. As Chief Research Officer (consulting) at Virtuous Sea Corporation, she leads applied research on workforce readiness and labour-market trends.",
-    "Earlier, she held executive roles with KnowledgeLink, including Chief Academic Officer, Regional Dean and Academic Dean. In those roles she led policy, quality assurance and faculty development across campuses in China and an online U.S. diploma program, and she later served as Head of School in Anguilla. She holds a Doctorate of Education in Leadership.",
+    "Earlier, she held executive roles with KnowledgeLink, including Chief Academic Officer, Regional Dean and Academic Dean. In those roles she led policy, quality assurance and faculty development across campuses in China and an online U.S. diploma program, and she later served as Head of School in Anguilla. She holds a Doctor of Education in Leadership.",
     "She is committed to contributing her experience to national development: helping Bahamian institutions prepare their people for AI-driven change, responsibly and measurably.",
   ],
   education: [
-    { deg: "Doctorate of Education (EdD) in Leadership", inst: "American College of Education", yr: "2025" },
+    { deg: "Doctor of Education (EdD) in Leadership", inst: "American College of Education", yr: "2025" },
     { deg: "Master of Education (MEd) in Educational Leadership", inst: "American College of Education", yr: "2014" },
     { deg: "Bachelor of Arts in International Relations", inst: "Lynn University", yr: "2004" },
     { deg: "Teacher & educational administration credentials: DC Elementary Education; DC Administrative Services (K–12 Principal / Assistant Principal)", inst: "Incl. Post-Baccalaureate Teaching Certification, Moreland University (2016)", yr: "2014–2016" },
