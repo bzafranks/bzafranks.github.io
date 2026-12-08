@@ -34,7 +34,7 @@ const PARTIALS = join(HERE, "partials");
 const args = new Set(process.argv.slice(2));
 const BASE = "https://bzafranks.github.io/curriculum-portfolio/";
 const NAME = "Barbara Zá Franks, EdD";
-const EMAIL = "barbara.franks@mydreamedu.org";
+const EMAIL = "bzafranks@gmail.com";
 const VERSION = "Version 1.0 · November 2026";
 
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
