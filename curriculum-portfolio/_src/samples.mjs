@@ -85,6 +85,20 @@ export const SAMPLES = {
     card: "A working self-paced lesson for Grade 4 students on cause-and-effect chains in science texts. A worked example, guided practice with hints, a mastery check on a new text, a reteach chosen by the student's error and a parallel second form. Includes the storyboard, feedback design, item bank, data specification and QA test paths.",
     tags: ["Self-paced eLearning", "Mastery learning", "Branching feedback", "xAPI-style data"],
   },
+  ws13: {
+    n: "WS13", file: "ws13-social-studies.html", label: "rep",
+    title: "Goods and Services on Maple Street: A Self-Paced Lesson for Grades 2–3",
+    hook: "Social studies for a young student learning online alone.",
+    card: "A working online lesson a second or third grader completes without an adult. A short narrated video with captions and a transcript, a hint on every practice answer, a mastery check that sends a student who is not there yet back to the exact video scene they need, and a toolbar of accessibility tools students can see. Includes the video script, hint design, item bank, accessibility table and data specification.",
+    tags: ["Self-paced K–12 online learning", "Video scripting", "Social studies", "Accessibility"],
+  },
+  ws14: {
+    n: "WS14", file: "ws14-foundational.html", label: "rep",
+    title: "The Magic of a Quiet Letter: Silent e Across K–2",
+    hook: "One phonics pattern prepared for, taught and extended across three grades.",
+    card: "A structured literacy sample: a Kindergarten bridge lesson, five scripted Grade 1 lessons on silent e with error-correction scripts, two original decodable readers with a word-by-word decodability audit, a mastery check with decision rules, and a Grade 2 extension on dropping the e. Written in my own words, without any published program's routines or materials.",
+    tags: ["Foundational skills", "Structured literacy", "Decodable text", "K–2"],
+  },
 };
 
 export const LABELS = {
@@ -97,13 +111,13 @@ export const LABELS = {
 
 export const PATHWAYS = [
   { file: "path-curriculum.html", name: "Curriculum & ELA", for: "Core ELA and K–12 curriculum development roles",
-    first: ["ws2", "ws1", "ws6"], also: ["ws3", "ws4", "ws5", "ws12", "ws11"] },
+    first: ["ws2", "ws1", "ws6"], also: ["ws14", "ws3", "ws4", "ws5", "ws13", "ws12", "ws11"] },
   { file: "path-editorial-qa.html", name: "Editorial QA", for: "Curriculum editorial QA and review roles",
     first: ["ws7", "ws6", "ws1"], also: ["ws10", "ws2"] },
   { file: "path-qa-leadership.html", name: "QA leadership", for: "Editorial QA lead and content operations roles",
     first: ["ws8", "ws7", "ws9"], also: ["ws6"] },
   { file: "path-instructional-design.html", name: "Instructional design", for: "eLearning, online, blended and adult learning design roles",
-    first: ["ws12", "ws9", "ws11"], also: ["ws7", "ws10"] },
+    first: ["ws13", "ws12", "ws9"], also: ["ws11", "ws7", "ws10"] },
   { file: "path-ai-evaluation.html", name: "AI evaluation", for: "Education evaluator and AI-output review roles",
     first: ["ws10", "ws7", "ws6"], also: ["ws4"] },
 ];
