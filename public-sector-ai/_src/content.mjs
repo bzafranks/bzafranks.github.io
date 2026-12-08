@@ -31,12 +31,12 @@ export const meta = {
   pdfFile: "Franks-Public-Sector-AI-Workforce-Capability-Portfolio-v1.0.pdf",
   title: "AI Workforce Development & Digital Transformation Portfolio",
   seoDescription:
-    "Dr. Barbara Zá Franks, EdD: AI learning architect and workforce development strategist. Learning systems, AI capability frameworks and evaluation for public service digital transformation.",
+    "Barbara Zá Franks, EdD: AI learning architect and workforce development strategist. Learning systems, AI capability frameworks and evaluation for public service digital transformation.",
 };
 
 export const person = {
-  name: "Dr. Barbara Zá Franks, EdD",
-  shortName: "Dr. Barbara Zá Franks",
+  name: "Barbara Zá Franks, EdD",
+  shortName: "Barbara Zá Franks, EdD",
   title: "AI Learning Architect · Workforce Development Strategist · Digital Transformation Consultant",
   supporting: "Education Executive · Learning Experience Designer · AI-Enabled Learning Systems Specialist",
   location: "Freeport, Grand Bahama, The Bahamas",
@@ -495,7 +495,7 @@ export const engagement = {
 /* ---------------- SECTION 9: PROFILE ---------------- */
 export const profile = {
   bio: [
-    "Dr. Barbara Zá Franks is a Bahamian education executive and AI learning architect based in Freeport, Grand Bahama. Over 18 years she has worked across K–12, online and international education, moving from the classroom to Chief Academic Officer of a multi-campus international school network.",
+    "Barbara Zá Franks, EdD, is a Bahamian education executive and AI learning architect based in Freeport, Grand Bahama. Over 18 years she has worked across K–12, online and international education, moving from the classroom to Chief Academic Officer of a multi-campus international school network.",
     "She currently owns K–12 Language Arts programming for 50+ Alpha Schools campuses at 2 Hour Learning, with responsibility spanning curriculum, assessment, intervention, analytics and AI-generated learning systems, working alongside learning science, product and engineering teams. As Chief Research Officer (consulting) at Virtuous Sea Corporation, she leads applied research on workforce readiness and labour-market trends.",
     "Earlier, she held executive roles with KnowledgeLink, including Chief Academic Officer, Regional Dean and Academic Dean. In those roles she led policy, quality assurance and faculty development across campuses in China and an online U.S. diploma program, and she later served as Head of School in Anguilla. She holds a Doctor of Education in Leadership.",
     "She is committed to contributing her experience to national development: helping Bahamian institutions prepare their people for AI-driven change, responsibly and measurably.",

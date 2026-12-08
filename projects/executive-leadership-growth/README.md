@@ -3,7 +3,7 @@
 **Educational Leadership & School Improvement Suite · Leadership Project #12 (L12)**
 A comprehensive framework for **evaluating, coaching, and developing exceptional educational leaders** — combining leadership standards, 360° feedback, executive coaching, professional growth plans, a leadership portfolio, and leadership analytics into one executive growth system.
 
-Part of the portfolio of **Dr. Barbara Zá Franks**, built on the shared portfolio design system.
+Part of the portfolio of **Barbara Zá Franks, EdD**, built on the shared portfolio design system.
 
 🔗 **Live:** https://bzafranks.github.io/projects/executive-leadership-growth/
 
@@ -63,4 +63,4 @@ Coach-facing cohort views, configurable standards frameworks (e.g. PSEL/NELP map
 
 Demonstrates the ability to design enterprise-scale executive leadership development systems that combine evaluation, coaching, reflection, analytics, and continuous professional learning — suitable for ministries, districts, universities, leadership academies, and consulting firms.
 
-© Dr. Barbara Zá Franks · All data is illustrative sample data for demonstration.
+© Barbara Zá Franks, EdD · All data is illustrative sample data for demonstration.

@@ -2,8 +2,7 @@
 
 *Making the Bahamas National Curriculum Accessible to Every Learner.*
 
-Project #5 in the **Curriculum Innovation & Instructional Design Portfolio** of Dr. Barbara Z.
-Franks. Built on the portfolio's shared design system; deployed at
+Project #5 in the **Curriculum Innovation & Instructional Design Portfolio** of Barbara Zá Franks, EdD. Built on the portfolio's shared design system; deployed at
 **https://bzafranks.github.io/projects/grade10-bio-udl/**.
 
 ## 📘 Project Overview
@@ -76,4 +75,4 @@ learners without compromising rigor.
 
 ---
 *Curriculum outcomes © Bahamas Ministry of Education (2010), used for educational demonstration
-with fidelity. System design © Dr. Barbara Zá Franks.*
+with fidelity. System design © Barbara Zá Franks, EdD.*

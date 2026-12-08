@@ -11,7 +11,7 @@ for name, lesson in (("kite", "Lesson 3: a_e and i_e"), ("mole", "Lesson 5: all 
     lines = open(path).read().strip().split("\n")
     title, paras = lines[0], [l for l in lines[1:] if l.strip()]
     r = audit(path)
-    out = f'<div class="c-passage c-reader"><h3>{html.escape(title)}</h3><p class="byline">Original decodable text by Barbara Zá Franks · {r["words"]} words · for {html.escape(lesson)}</p>'
+    out = f'<div class="c-passage c-reader"><h3>{html.escape(title)}</h3><p class="byline">Original decodable text by Barbara Zá Franks, EdD · {r["words"]} words · for {html.escape(lesson)}</p>'
     out += "".join(f"<p>{html.escape(p)}</p>" for p in paras) + "</div>"
     open(os.path.join(parts, f"reader-{name}.html"), "w").write(out)
     c = r["counts"]

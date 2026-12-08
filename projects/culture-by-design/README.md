@@ -1,7 +1,7 @@
 # Culture by Design
 ### A Research-Based Framework for Building Positive School Culture, Trust & Organizational Excellence
 
-A project in the **Educational Leadership & School Improvement Suite**, part of Dr. Barbara Zá Franks'
+A project in the **Educational Leadership & School Improvement Suite**, part of Barbara Zá Franks'
 portfolio. Built on the shared portfolio design system; deployed at
 **https://bzafranks.github.io/projects/culture-by-design/**.
 
@@ -66,5 +66,5 @@ assessments, and translate organizational psychology into scalable systems — f
 HR teams, and school networks.
 
 ---
-*© Dr. Barbara Zá Franks. A framework created for demonstration; research-informed, with illustrative
+*© Barbara Zá Franks, EdD. A framework created for demonstration; research-informed, with illustrative
 culture surveys & scenarios.*

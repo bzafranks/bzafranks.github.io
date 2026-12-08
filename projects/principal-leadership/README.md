@@ -1,8 +1,8 @@
 # Principal Leadership Excellence Framework
 ### An Evidence-Based Leadership System for Building Exceptional School Leaders
 
-The first project in the **Educational Leadership & School Improvement Suite**, part of Dr. Barbara Z.
-Franks' portfolio. Built on the shared portfolio design system; deployed at
+The first project in the **Educational Leadership & School Improvement Suite**, part of Barbara Zá Franks, EdD
+' portfolio. Built on the shared portfolio design system; deployed at
 **https://bzafranks.github.io/projects/principal-leadership/**.
 
 ## 📘 Project Overview
@@ -72,5 +72,5 @@ principal-development frameworks, translate research into practical implementati
 transformational school improvement — for ministries, districts, universities, and leadership academies.
 
 ---
-*© Dr. Barbara Zá Franks. A leadership framework created for demonstration; research-informed, with
+*© Barbara Zá Franks, EdD. A leadership framework created for demonstration; research-informed, with
 illustrative examples and scenarios.*
