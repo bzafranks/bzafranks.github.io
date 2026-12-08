@@ -33,7 +33,7 @@ const PAGES = join(HERE, "pages");
 const PARTIALS = join(HERE, "partials");
 const args = new Set(process.argv.slice(2));
 const BASE = "https://bzafranks.github.io/curriculum-portfolio/";
-const NAME = "Dr. Barbara Z. Franks, EdD";
+const NAME = "Dr. Barbara Zá Franks, EdD";
 const EMAIL = "barbara.franks@mydreamedu.org";
 const VERSION = "Version 1.0 · November 2026";
 
